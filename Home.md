@@ -11,17 +11,17 @@ Initialising project. No software created.
 
 Various sensors or actors can be connected to a Raspberry Pi Cluster. The Raspberry Pis (we sometimes call it R3.14, not to be confused with R2D2 ;-) are connected with the cloud. The cloud application runs on OpenShift. Users connect via Browser or Mobile App to the cloud application.
 
-## Requirements
-
-1. The cloud app provides services for multiple tenants
-1. The application is meant to be scalable. There should be no practical limit in the number of sensors or tenants
-1. The data from the tenants should be separated or analysed together depending on privacy requirements.
- 
 The project consists of three main parts:
 * Sensor network
 * Cloud control server
 * Client application
 
+### Requirements
+
+1. The cloud app provides services for multiple tenants
+1. The application is meant to be scalable. There should be no practical limit in the number of sensors or tenants
+1. The data from the tenants should be separated or analysed together depending on privacy requirements.
+ 
 ### Sensor network
 
 ### Cloud control server

@@ -1,6 +1,6 @@
-Welcome to the Homga wiki!
+Welcome to the Hogarama wiki!
 
-Homgarama is a internal project from [Gepardec](http://www.gepardec.com) to experiment with some technologies.
+Hogarama is a internal project from [Gepardec](http://www.gepardec.com) to experiment with some technologies.
 
 ## Status
 

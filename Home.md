@@ -1,6 +1,6 @@
 Welcome to the Homga wiki!
 
-Homga (working name) is a internal project from [Gepardec](http://www.gepardec.com) to experiment with some technologies.
+Homgarama is a internal project from [Gepardec](http://www.gepardec.com) to experiment with some technologies.
 
 ## Status
 

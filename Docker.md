@@ -30,5 +30,9 @@ sudo docker run -d --name nexus -e JAVA_MIN_MEM=128m -e VIRTUAL_HOST=nexus.hogar
 Sets the domain name for the nginx-proxy. So when the nginx-proxy gets a http call to nexus.hogarama.gepardec.at it is forwarded to the nexus container to port 8081
 
 ## -v /data/nexus/nexus-data/:/nexus-data
-/data/nexus/nexus-data/ is the attached volume in aws. For documentation see here.
+/data/nexus/nexus-data/ is the attached volume in aws. For documentation see [here](https://sites.google.com/a/gepardec.com/internal/hogarama).
+/nexus-data is the mapped folder in the container.
+
+## --security-opt=label:type:docker_t
+selinux security issue.
 

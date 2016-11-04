@@ -15,3 +15,17 @@ Is where the certificates are for https
 
 ### /var/run/docker.sock
 This docker container recognises when an other container is started. It checks if a environment variable VIRTUAL_HOST is set for the other container.
+To view which containers are recognized by nginx: 
+sudo docker exec -it nginx-proxy cat /etc/nginx/conf.d/default.conf
+
+### --security-opt=label:type:docker_t
+Is for selinux security.
+
+## sonatype/docker-nexus3
+This container is our nexus3.
+To start this container:
+sudo docker run -d --name nexus -e JAVA_MIN_MEM=128m -e VIRTUAL_HOST=nexus.hogarama.gepardec.at -e VIRTUAL_PORT=8081 -v /data/nexus/nexus-data/:/nexus-data  --security-opt=label:type:docker_t  sonatype/docker-nexus3
+
+## -e VIRTUAL_HOST=nexus.hogarama.gepardec.at
+Set the 
+

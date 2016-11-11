@@ -35,7 +35,7 @@ Raspberry Installation (Step by Step):
       * apt-get upgrade
 
 * WIFI configuration:
-      * change content of /etc/wpa_supplicant/wpa_supplicant.conf
+      * change the content of /etc/wpa_supplicant/wpa_supplicant.conf
 ```
 country=GB
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev

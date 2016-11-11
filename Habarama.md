@@ -7,6 +7,9 @@ Habarama is a part of the Hogarama Project responsible for collecting data and c
 docker build -t habarama Habarama/docker
 ``` 
 
+**NOTE:** For Raspberry build please first modify Dockerfile.
+
+
 ## Usage
 The following command will run Habarama with default configuration on the host machine:
 ```
@@ -24,7 +27,7 @@ docker run \
        habarama
 ```
 
-#Manual Installation
+## Manual Installation
 
 Raspberry Installation (Step by Step):
 
@@ -63,6 +66,17 @@ network={
 * -Project installation:
     * git clone https://github.com/Gepardec/Hogarama.git
     * docker build Dockerfile
+
+## Troubleshooting
+
+### libsigar-arm-linux.so for raspberry
+```
+wget http://sourceforge.net/projects/sigar/files/sigar/1.6/hyperic-sigar-1.6.4-src.tar.gz
+tar -zxf hyperic-sigar-1.6.4-src.tar.gz
+cd hyperic-sigar-1.6.4-src/bindings/java
+ant
+```
+Your file should be located in `sigar-bin/lib/libsigar-arm-linux.so`. To test run: `java -jar sigar-bin/lib/sigar.jar`.
 
 
    

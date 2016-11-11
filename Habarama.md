@@ -36,13 +36,13 @@ Raspberry Installation (Step by Step):
 
 * WIFI configuration:
       * change content of /etc/wpa_supplicant/wpa_supplicant.conf
-    
+```
 `country=GB`
 `ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`
 `update_config=1 `
 
 `network={`
-        `ssid="Gepardec"`
+        `ssid="{SSID}"`
         `scan_ssid=1`
         `psk="{PASSWORD}"`
         `mode=0`
@@ -54,8 +54,7 @@ Raspberry Installation (Step by Step):
         `id_str="raspi"`
         `priority=1`
 `}`
-
-Change ssid and psk!
+```
 
 * -Docker installation:
     * curl -sSL https://get.docker.com | sh

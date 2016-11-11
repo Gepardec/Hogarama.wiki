@@ -55,17 +55,15 @@ c`ountry=GB`
         `priority=1`
 `}`
 
-**Change ssid and psk!**
+Change ssid and psk!
 
 * -Docker installation:
-
-curl -sSL https://get.docker.com | sh
-sudo usermod -aG docker pi
+    * curl -sSL https://get.docker.com | sh
+    * sudo usermod -aG docker pi
 
 * -Project installation:
-
-git clone https://github.com/Gepardec/Hogarama.git
-docker build Dockerfile
+    * git clone https://github.com/Gepardec/Hogarama.git
+    * docker build Dockerfile
 
 
    

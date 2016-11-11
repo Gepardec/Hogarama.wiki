@@ -37,7 +37,7 @@ Raspberry Installation (Step by Step):
 * WIFI configuration:
       * change content of /etc/wpa_supplicant/wpa_supplicant.conf
     
-c`ountry=GB`
+`country=GB`
 `ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`
 `update_config=1 `
 

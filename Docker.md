@@ -22,7 +22,7 @@ sudo docker exec -it nginx-proxy cat /etc/nginx/conf.d/default.conf
 Is for selinux security. Without it docker does not have the permission for the connected folders
 
 ## sonatype/docker-nexus3
-This container is our nexus3.
+This container is our nexus3. Documentation can be found [here](https://hub.docker.com/r/sonatype/nexus3/).
 To start this container:
 sudo docker run -d --name nexus -e JAVA_MIN_MEM=128m -e VIRTUAL_HOST=nexus.hogarama.gepardec.at -e VIRTUAL_PORT=8081 -v /data/nexus/nexus-data/:/nexus-data  --security-opt=label:type:docker_t  sonatype/docker-nexus3
 

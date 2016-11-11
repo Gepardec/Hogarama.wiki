@@ -44,7 +44,7 @@ Raspberry Installation (Step by Step):
 `network={`
         `ssid="Gepardec"`
         `scan_ssid=1`
-        `psk="ansoMenOrkSmulUE"`
+        `psk="{PASSWORD}"`
         `mode=0`
         `proto=WPA2`
         `key_mgmt=WPA-PSK`

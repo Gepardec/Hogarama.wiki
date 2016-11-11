@@ -28,41 +28,41 @@ docker run \
 
 Raspberry Installation (Step by Step):
 
--https://www.raspberrypi.org/learning/noobs-install/
+* https://www.raspberrypi.org/learning/noobs-install/
 
--Update and Upgrade
-      apt-get update
-      apt-get upgrade
+* Update and Upgrade
+      * apt-get update
+      * apt-get upgrade
 
--WIFI configuration:
-      change content of /etc/wpa_supplicant/wpa_supplicant.conf
+* WIFI configuration:
+      * change content of /etc/wpa_supplicant/wpa_supplicant.conf
     
-country=GB
-ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-update_config=1 
+c`ountry=GB`
+`ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`
+`update_config=1 `
 
-network={
-        ssid="Gepardec"
-        scan_ssid=1
-        psk="ansoMenOrkSmulUE"
-        mode=0
-        proto=WPA2
-        key_mgmt=WPA-PSK
-        pairwise=CCMP
-        group=CCMP
-        auth_alg=OPEN
-        id_str="raspi"
-        priority=1
-}
+`network={`
+        `ssid="Gepardec"`
+        `scan_ssid=1`
+        `psk="ansoMenOrkSmulUE"`
+        `mode=0`
+        `proto=WPA2`
+        `key_mgmt=WPA-PSK`
+        `pairwise=CCMP`
+        `group=CCMP`
+        `auth_alg=OPEN`
+        `id_str="raspi"`
+        `priority=1`
+`}`
 
-Change ssid and psk!
+**Change ssid and psk!**
 
--Docker installation:
+* -Docker installation:
 
 curl -sSL https://get.docker.com | sh
 sudo usermod -aG docker pi
 
--Project installation:
+* -Project installation:
 
 git clone https://github.com/Gepardec/Hogarama.git
 docker build Dockerfile

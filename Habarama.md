@@ -76,7 +76,7 @@ tar -zxf hyperic-sigar-1.6.4-src.tar.gz
 cd hyperic-sigar-1.6.4-src/bindings/java
 ant
 ```
-Your file should be located in `sigar-bin/lib/libsigar-arm-linux.so`. To test run: `java -jar sigar-bin/lib/sigar.jar`.
+Path to libsigar-arm-linux.so file: `sigar-bin/lib/libsigar-arm-linux.so`. To test run: `java -jar sigar-bin/lib/sigar.jar`.
 
 
    

@@ -33,8 +33,27 @@ The project repository contains a directory named with example configurations. T
 ### System info configuration
 This configuration set up single OpenHab instant. The system-info-binding is used to displays informations about running system. The configuration can be found in `configurations` directory. To use this configuration simply mount this directory in container under `/OpenHab/configurations`.
 
+```
+docker run -p 8080:8080 -v <path_to_Hogarama>/Habarama/docker/example/configurations:/OpenHab/configurations -d habarama
+```
+
 ### MQTT configuration
-Coming soon.
+This is an example with two OpenHab nodes connected to mqtt broker. After successful start you can see on each node uptime information from both nodes. First you need to start mqtt broker. Then you muss adjust configuration for both nodes to use the broker. Open `mqtt/node1/openhab.cfg` in your favorite text editor and on the line 517 replace `<brokerIp>` with IP address of mqtt broker. Repeat the same procedure for node2.
+
+Start mqtt broker:
+```
+docker run -p 1883:1883 -p 9001:9001 -d toke/mosquitto
+```
+
+Start node1:
+```
+docker run -p 8080:8080 -v <path_to_Hogarama>/Habarama/docker/example/mqtt/node1:/OpenHab/configurations -d habarama
+```
+
+Start node2:
+```
+docker run -p 8090:8080 -v <path_to_Hogarama>/Habarama/docker/example/mqtt/node2:/OpenHab/configurations -d habarama
+```
 
 ## Raspberry Manual Installation
 

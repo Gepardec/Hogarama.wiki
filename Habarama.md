@@ -4,7 +4,7 @@ Habarama is a part of the Hogarama Project responsible for collecting data and c
 
 ## Build
 ```
-docker build -t habarama Habarama/docker
+docker build -t habarama Habarama/docker .
 ``` 
 
 **NOTE:** For Raspberry build please first modify Dockerfile.
@@ -27,7 +27,16 @@ docker run \
        habarama
 ```
 
-## Manual Installation
+## Example configuration
+The project repository contains a directory named with example configurations. This directory can be found under `Hogarama/Habarama/docker/example` and contains following configuration.
+
+### System info configuration
+This configuration set up single OpenHab instant. The system-info-binding is used to displays informations about running system. The configuration can be found in `configurations` directory. To use this configuration simply mount this directory in container under `/OpenHab/configurations`.
+
+### MQTT configuration
+Coming soon.
+
+## Raspberry Manual Installation
 
 Raspberry Installation (Step by Step):
 

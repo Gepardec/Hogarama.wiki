@@ -49,11 +49,11 @@ Port 9042 and 9160 are exported.
 ## Connect to the Cassandra instance
 sudo docker run -it --link cassandra --rm cassandra:3.9 sh -c 'exec cqlsh ${IP}'
 
-## Create a new cassandra container and connect to 'cassandra':
+## Create a new cassandra container and connect to 'cassandra' (*n)
 sudo docker run --name cassandra2 -d -e CASSANDRA_SEEDS="$(sudo docker inspect --format='{{ .NetworkSettings.IPAddress }}' cassandra)" cassandra:3.9
 
-## Check the cluster:
+## Check the cluster
 sudo docker exec -i -t cassandra sh -c 'nodetool status'
 
-## Remove node:
+## Remove node
 sudo docker exec -i -t cassandra sh -c 'nodetool removenode ID'

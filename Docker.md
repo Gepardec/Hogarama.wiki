@@ -37,7 +37,7 @@ Sets the domain name for the nginx-proxy. So when the nginx-proxy gets a http ca
 selinux security issue.
 
 
-# Cassandra (cluster)
+**# Cassandra (cluster)**
 Documentation can be found [here](https://hub.docker.com/_/cassandra/).
 
 ## Start first Cassandra instance

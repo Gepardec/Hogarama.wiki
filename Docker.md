@@ -36,3 +36,24 @@ Sets the domain name for the nginx-proxy. So when the nginx-proxy gets a http ca
 ## --security-opt=label:type:docker_t
 selinux security issue.
 
+
+# Cassandra (cluster)
+Documentation can be found [here](https://hub.docker.com/_/cassandra/).
+
+## Start first Cassandra instance
+sudo docker run --name cassandra -p 9042:9042 -p 9160:9160 -d cassandra:3.9
+
+### -p 9042:9042 -p 9160:9160
+Port 9042 and 9160 are exported.
+
+## Connect to the Cassandra instance
+sudo docker run -it --link cassandra --rm cassandra:3.9 sh -c 'exec cqlsh ${IP}'
+
+## Create a new cassandra container and connect to 'cassandra':
+sudo docker run --name cassandra2 -d -e CASSANDRA_SEEDS="$(sudo docker inspect --format='{{ .NetworkSettings.IPAddress }}' cassandra)" cassandra:3.9
+
+## Check the cluster:
+sudo docker exec -i -t cassandra sh -c 'nodetool status'
+
+## Remove node:
+sudo docker exec -i -t cassandra sh -c 'nodetool removenode ID'

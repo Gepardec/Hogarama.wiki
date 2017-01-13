@@ -4,7 +4,8 @@ The central docker image is jwilder/nginx-proxy. It is a reverse proxy to route 
 
 ## jwilder/nginx-proxy
 Documentation can be found [here](https://github.com/jwilder/nginx-proxy).
-To start this container:
+
+## To start this container:
 docker run --name nginx-proxy -d -p 80:80 -p 443:443 --restart=always -v /data/sandbox/Docker/NginxProxy/vhost.d:/etc/nginx/vhost.d:ro -v /data/sandbox/Docker/NginxProxy/certs:/etc/nginx/certs:ro -v /var/run/docker.sock:/tmp/docker.sock:ro --security-opt=label:type:docker_t jwilder/nginx-proxy
 
 ### -p 80:80 -p 443:443
@@ -28,8 +29,17 @@ Because of a problem with nginx-proxy the endpoint for nexus is:
 http://hogarama.gepardec.at:8081/
 Not really secure so this has to be FIXED!
 
-To start this container:
-docker run -d --name nexus --restart=always -p 8081:8081 -e VIRTUAL_HOST=dockerrep.hogarama.gepardec.at -e VIRTUAL_PORT=8082 -v /data/nexus/nexus-data/:/nexus-data --security-opt=label:type:docker_t sonatype/nexus3
+To connect the docker client to the repository type:
+docker login dockerrep.hogarama.gepardec.at
+Most likely you will get an error because you have to add the certificate on your computer.
+Download the certificate from AWS /data/sandbox/Docker/NginxProxy/certs
+Have a look [here](https://docs.docker.com/registry/insecure/#docker-still-complains-about-the-certificate-when-using-authentication)
+
+After that restart the docker deamon and you are good to go.
+
+
+## To start this container:
+docker run -d --name nexus --restart=always -p 8081:8081 -p 8082:8082 -e VIRTUAL_HOST=dockerrep.hogarama.gepardec.at -e VIRTUAL_PORT=8082 -v /data/nexus/nexus-data/:/nexus-data --security-opt=label:type:docker_t sonatype/nexus3
 
 ## -e VIRTUAL_HOST=dockerrep.hogarama.gepardec.at -e VIRTUAL_PORT=8081
 docker client can push to https://dockerrep.hogarama.gepardec.at

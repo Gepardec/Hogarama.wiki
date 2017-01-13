@@ -5,13 +5,13 @@ The central docker image is jwilder/nginx-proxy. It is a reverse proxy to route 
 ## jwilder/nginx-proxy
 Documentation can be found [here](https://github.com/jwilder/nginx-proxy).
 To start this container:
-sudo docker run --name nginx-proxy -d -p 80:80 -p 443:443 --restart=always -v /home/ec2-user/Docker/NginxProxy:/etc/nginx/certs -v /var/run/docker.sock:/tmp/docker.sock:ro --security-opt=label:type:docker_t  jwilder/nginx-proxy 
+docker run --name nginx-proxy -d -p 80:80 -p 443:443 --restart=always -v /data/sandbox/Docker/NginxProxy/vhost.d:/etc/nginx/vhost.d:ro -v /data/sandbox/Docker/NginxProxy/certs:/etc/nginx/certs:ro -v /var/run/docker.sock:/tmp/docker.sock:ro --security-opt=label:type:docker_t jwilder/nginx-proxy
 
 ### -p 80:80 -p 443:443
 Port 80 and 443 is exported.
 
-### -v /home/ec2-user/Docker/NginxProxy:/etc/nginx/certs
-Is where the certificates are for https
+### -v /data/sandbox/Docker/NginxProxy/certs:/etc/nginx/certs:ro
+Mounts certificates in /data/sandbox/Docker/NginxProxy/certs to /etc/nginx/certs in the container with read-only.
 
 ### -v /var/run/docker.sock:/tmp/docker.sock:ro
 This docker container recognises when an other container is started. It checks if a environment variable VIRTUAL_HOST is set for the other container.
@@ -23,11 +23,18 @@ Is for selinux security. Without it docker does not have the permission for the 
 
 ## sonatype/nexus3
 This container is our nexus3. Documentation can be found [here](https://hub.docker.com/r/sonatype/nexus3/).
-To start this container:
-sudo docker run -d --name nexus -e JAVA_MIN_MEM=128m -e VIRTUAL_HOST=nexus.hogarama.gepardec.at -e VIRTUAL_PORT=8081 -v /data/nexus/nexus-data/:/nexus-data  --security-opt=label:type:docker_t  sonatype/nexus3
 
-## -e VIRTUAL_HOST=nexus.hogarama.gepardec.at -e VIRTUAL_PORT=8081
-Sets the domain name for the nginx-proxy. So when the nginx-proxy gets a http call to nexus.hogarama.gepardec.at it is forwarded to the nexus container to port 8081
+Because of a problem with nginx-proxy the endpoint for nexus is:
+http://hogarama.gepardec.at:8081/
+Not really secure so this has to be FIXED!
+
+To start this container:
+docker run -d --name nexus --restart=always -p 8081:8081 -e VIRTUAL_HOST=dockerrep.hogarama.gepardec.at -e VIRTUAL_PORT=8082 -v /data/nexus/nexus-data/:/nexus-data --security-opt=label:type:docker_t sonatype/nexus3
+
+## -e VIRTUAL_HOST=dockerrep.hogarama.gepardec.at -e VIRTUAL_PORT=8081
+docker client can push to https://dockerrep.hogarama.gepardec.at
+certificates need to be installed on client:
+TBD
 
 ## -v /data/nexus/nexus-data/:/nexus-data
 /data/nexus/nexus-data/ is the attached volume in aws. For documentation see [here](https://sites.google.com/a/gepardec.com/internal/hogarama).

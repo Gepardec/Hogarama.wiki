@@ -5,7 +5,7 @@ The central docker image is jwilder/nginx-proxy. It is a reverse proxy to route 
 ## jwilder/nginx-proxy
 Documentation can be found [here](https://github.com/jwilder/nginx-proxy).
 
-## To start this container:
+### To start this container:
 docker run --name nginx-proxy -d -p 80:80 -p 443:443 --restart=always -v /data/sandbox/Docker/NginxProxy/vhost.d:/etc/nginx/vhost.d:ro -v /data/sandbox/Docker/NginxProxy/certs:/etc/nginx/certs:ro -v /var/run/docker.sock:/tmp/docker.sock:ro --security-opt=label:type:docker_t jwilder/nginx-proxy
 
 ### -p 80:80 -p 443:443
@@ -38,39 +38,39 @@ Have a look [here](https://docs.docker.com/registry/insecure/#docker-still-compl
 After that restart the docker deamon and you are good to go.
 
 
-## To start this container:
+### To start this container:
 docker run -d --name nexus --restart=always -p 8081:8081 -p 8082:8082 -e VIRTUAL_HOST=dockerrep.hogarama.gepardec.at -e VIRTUAL_PORT=8082 -v /data/nexus/nexus-data/:/nexus-data --security-opt=label:type:docker_t sonatype/nexus3
 
-## -e VIRTUAL_HOST=dockerrep.hogarama.gepardec.at -e VIRTUAL_PORT=8081
+### -e VIRTUAL_HOST=dockerrep.hogarama.gepardec.at -e VIRTUAL_PORT=8081
 docker client can push to https://dockerrep.hogarama.gepardec.at
 certificates need to be installed on client:
 TBD
 
-## -v /data/nexus/nexus-data/:/nexus-data
+### -v /data/nexus/nexus-data/:/nexus-data
 /data/nexus/nexus-data/ is the attached volume in aws. For documentation see [here](https://sites.google.com/a/gepardec.com/internal/hogarama).
 /nexus-data is the mapped folder in the container.
 
-## --security-opt=label:type:docker_t
+### --security-opt=label:type:docker_t
 selinux security issue.
 
 ---------------------------------------------------------------------------------
-# Cassandra (cluster)
+## Cassandra (cluster)
 Documentation can be found [here](https://hub.docker.com/_/cassandra/).
 
-## Start first Cassandra instance
+### Start first Cassandra instance
 sudo docker run --name cassandra -p 9042:9042 -p 9160:9160 -d cassandra:3.9
 
 ### -p 9042:9042 -p 9160:9160
 Port 9042 and 9160 are exported.
 
-## Connect to the Cassandra instance
+### Connect to the Cassandra instance
 sudo docker run -it --link cassandra --rm cassandra:3.9 sh -c 'exec cqlsh ${IP}'
 
-## Create a new cassandra container and connect to 'cassandra' (*n)
+### Create a new cassandra container and connect to 'cassandra' (*n)
 sudo docker run --name cassandra2 -d -e CASSANDRA_SEEDS="$(sudo docker inspect --format='{{ .NetworkSettings.IPAddress }}' cassandra)" cassandra:3.9
 
-## Check the cluster
+### Check the cluster
 sudo docker exec -i -t cassandra sh -c 'nodetool status'
 
-## Remove node
+### Remove node
 sudo docker exec -i -t cassandra sh -c 'nodetool removenode ID'

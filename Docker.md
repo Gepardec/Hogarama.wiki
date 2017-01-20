@@ -43,8 +43,6 @@ docker run -d --name nexus --restart=always -p 8081:8081 -p 8082:8082 -e VIRTUAL
 
 ### -e VIRTUAL_HOST=dockerrep.hogarama.gepardec.at -e VIRTUAL_PORT=8081
 docker client can push to https://dockerrep.hogarama.gepardec.at
-certificates need to be installed on client:
-TBD
 
 ### -v /data/nexus/nexus-data/:/nexus-data
 /data/nexus/nexus-data/ is the attached volume in aws. For documentation see [here](https://sites.google.com/a/gepardec.com/internal/hogarama).

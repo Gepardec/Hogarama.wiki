@@ -52,6 +52,18 @@ docker client can push to https://dockerrep.hogarama.gepardec.at
 selinux security issue.
 
 ---------------------------------------------------------------------------------
+## Jenkins(dockerrep.hogarama.gepardec.at/jenkins-hogarama)
+To start jenkins on AWS:
+```
+docker run -d --name jenkins --restart=always --privileged -p 8180:8080 -e VIRTUAL_HOST=jenkins.hogarama.gepardec.at -e VIRTUAL_PORT=8180 -v /data/jenkins/ciwork:/var/lib/jenkins --security-opt=label:type:docker_t dockerrep.hogarama.gepardec.at/jenkins-hogarama
+```
+
+Jenkins is up on:
+[https://jenkins.hogarama.gepardec.at/](https://jenkins.hogarama.gepardec.at/)
+
+More details can be found [here](https://github.com/Gepardec/Hogarama/tree/master/Jenkins)
+
+---------------------------------------------------------------------------------
 ## Cassandra (cluster)
 Documentation can be found [here](https://hub.docker.com/_/cassandra/).
 

@@ -23,8 +23,30 @@ The project consists of three main parts:
 1. The data from the tenants should be separated or analysed together depending on privacy requirements.
  
 ### Sensor network
+Message format:
+```
+{
+  "sensorName": <sensorName>,
+  "type": <sensorType>,
+  "value": <value>,
+  "location": <location>,
+  "version": <version>
+}
+```
 
 ### Cloud control server
+Db entry format:
+```
+{
+  "_id": <id>,
+  "time": <timeStamp>,
+  "sensorName": <sensorName>,
+  "type": <sensorType>,
+  "value": <value>,
+  "location": <location>,
+  "version": <version>
+}
+```
 
 ### Client application
 

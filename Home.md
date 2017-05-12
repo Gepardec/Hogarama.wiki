@@ -49,10 +49,6 @@ Db entry format:
 ```
 REST-Service:
 
-Sensor-Data from Cassandra: 
-* All database entries: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/cassandra
-* Only last \<n\> database entries: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/cassandra/<n\>
-
 Sensor-Data from MongoDB:
 * All database entries: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/mongodb
 * Only last \<n\> database entries: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/mongodb/<n\>

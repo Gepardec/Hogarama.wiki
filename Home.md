@@ -50,8 +50,11 @@ Db entry format:
 REST-Service:
 
 Sensor-Data from MongoDB:
-* All database entries: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/mongodb
-* Only last \<n\> database entries: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/mongodb/<n\>
+* All sensor-data entries: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/allData
+* Only last \<n\> sensor-data entries: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/allData/limit=<n\>
+* All sensor names: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/
+* All sensor-data entries for a certain \<sensorName\>: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/sensor=<sensorName\>
+* Only last \<n\> sensor-data entries for a certain \<sensorName\>: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/sensor=<sensorName\>/limit=<n\>
 
 ### Client application
 

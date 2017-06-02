@@ -7,8 +7,8 @@ Create a rough outline of the new wiki with a hierarchical structure (cf. sitema
 
 ### Demo-structure: 
 
-1 Hogarama
-1 1 Cloud
+    Hogarama
+        Cloud
 
 		FluentD
 		AMQ

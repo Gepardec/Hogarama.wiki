@@ -7,7 +7,7 @@ Create a rough outline of the new wiki with a hierarchical structure (cf. sitema
 
 ### Demo-structure: 
 
-1. Hogarama
+1. [Hogarama](/Gepardec/Hogarama/wiki/Docker)
    1. Cloud
       1. FluentD
       1. AMQ

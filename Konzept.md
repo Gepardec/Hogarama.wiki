@@ -6,8 +6,8 @@ Tabula rasa: Backup of the current wiki and removal.
 Create a rough outline of the new wiki with a hierarchical structure (cf. sitemaps) with a few main “nodes” (entries) containing “zoomable” links into details.
 
 ### Demo-structure: 
-Hogarama
-	Cloud
+1 Hogarama
+1 1 Cloud
 		FluentD
 		AMQ
 		JBoss

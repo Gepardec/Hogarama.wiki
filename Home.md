@@ -1,4 +1,4 @@
-Hogarama is a modern home-gardening automation system, running in the cloud and on Raspberry Pi.
+Hogarama is a modern home-gardening automation system.
 
 One part runs in the [Cloud](/Gepardec/Hogarama/wiki/Cloud), the other is installed on [Raspberry Pi](/Gepardec/Hogarama/wiki/Hobarama).
 

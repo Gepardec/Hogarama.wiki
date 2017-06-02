@@ -49,7 +49,7 @@ Db entry format:
 ```
 REST-Service:
 
-Sensor-Data from MongoDB:
+How to retrieve Sensor-Data from REST service:
 * All sensor-data entries: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/allData
 * Only last \<n\> sensor-data entries (eg 5): https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/allData?maxNumber=5
 * All sensor names: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/

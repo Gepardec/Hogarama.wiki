@@ -51,10 +51,10 @@ REST-Service:
 
 Sensor-Data from MongoDB:
 * All sensor-data entries: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/allData
-* Only last \<n\> sensor-data entries: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/allData/limit=<n\>
+* Only last \<n\> sensor-data entries (eg 5): https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/allData?maxNumber=5
 * All sensor names: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/
-* All sensor-data entries for a certain \<sensorName\>: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/sensor=<sensorName\>
-* Only last \<n\> sensor-data entries for a certain \<sensorName\>: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/sensor=<sensorName\>/limit=<n\>
+* All sensor-data entries for a certain \<sensorName\> (eg sensorName=Pflane): https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/allData?sensor=Pflanze
+* Only last \<n\> sensor-data entries for a certain \<sensorName\> (eg 5 entries for Pflanze): https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/allData?sensor=Pflanze&maxNumber=5
 
 ### Client application
 

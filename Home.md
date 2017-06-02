@@ -1,11 +1,13 @@
 # [Hogarama](/Gepardec/Hogarama/wiki/Hogarama)
+Short description. Details on Page
 ## Cloud
 ### FluentD
 ### AMQ
 ### JBoss
-### Mongo
-## Raspberry Pi
+### MongoDB
+## Habarama
+### Raspberry Pi
 ### Sensors
-Moisture
 ### Set-up
+## Hogajama
 

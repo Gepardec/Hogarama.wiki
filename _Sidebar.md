@@ -6,6 +6,6 @@
 ### Mongo
 ## Raspberry Pi
 ### Sensors
-#### Moisture
+Moisture
 ### Set-up
 

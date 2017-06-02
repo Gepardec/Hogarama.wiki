@@ -7,17 +7,16 @@ Create a rough outline of the new wiki with a hierarchical structure (cf. sitema
 
 ### Demo-structure: 
 
-    Hogarama
-        Cloud
-
-		FluentD
-		AMQ
-		JBoss
-		Mongo
-	Raspberry Pi
-		Sensors
-			Moisture
-		Set-up
+1. Hogarama
+1.1. Cloud
+1. FluentD
+1. 		AMQ
+1. 		JBoss
+1. 		Mongo
+1. 	Raspberry Pi
+1. 		Sensors
+1. 			Moisture
+1. 		Set-up
 
 # Concepts
 ## Documentation First!

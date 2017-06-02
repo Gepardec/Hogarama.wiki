@@ -1,4 +1,4 @@
-* [Hogarama](/Gepardec/Hogarama/wiki/Hogarama)
+* [Hogarama](/Gepardec/Hogarama/wiki/)
   * [Cloud](/Gepardec/Hogarama/wiki/Cloud)
     * [Fluentd](/Gepardec/Hogarama/wiki/Fluentd)
     * [AMQ](/Gepardec/Hogarama/wiki/AMQ)

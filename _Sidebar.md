@@ -1,4 +1,4 @@
-# [Hogarama](/Gepardec/Hogarama/wiki/)
+# [Hogarama](/Gepardec/Hogarama/wiki/Hogarama)
 ## Cloud
 ### FluentD
 ### AMQ

@@ -42,3 +42,7 @@ network={
 * sudo dd if=2017-04-10-raspbian-jessie-lite.img of=/dev/mmcblk0 status=progress
 * sync
 
+
+Raspberry:
+pi/raspberry. Change to germany keyboard layout:
+* sudo vi /etc/default/keyboard ==> change en --> de and reboot

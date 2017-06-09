@@ -2,7 +2,7 @@
 
 Tabula rasa: Backup of the current wiki and removal.
 
-## Structure of the wiki
+## Structure of the Wiki
 Create a rough outline of the new wiki with a hierarchical structure (cf. sitemaps) with a few main “nodes” (entries) containing “zoomable” links into details (cf. [the sidebar](_Sidebar/_edit)).
 
 ## Concepts

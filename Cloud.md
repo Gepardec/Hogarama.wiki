@@ -1,1 +1,1 @@
-The Cloud is based on the OpenShift system.
+The Cloud is based on the OpenShift system. It consists of AMQ, Fluentd and MongoDB.

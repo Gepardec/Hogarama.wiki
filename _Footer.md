@@ -1,1 +1,1 @@
-For the guidelines how to edit the wiki, please refer to [the Wiki Guidelin](Guideline)
+For the guidelines how to edit the wiki, please refer to [the Wiki Guideline](Guideline).

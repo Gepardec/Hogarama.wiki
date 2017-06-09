@@ -1,5 +1,5 @@
 The sensor data has the following format:
-
+```
 {
   "_id": <id>,
   "time": <timeStamp>,
@@ -9,3 +9,4 @@ The sensor data has the following format:
   "location": <location>,
   "version": <version>
 }
+```

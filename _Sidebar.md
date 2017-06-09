@@ -9,6 +9,7 @@
     * [Sensors](/Gepardec/Hogarama/wiki/Sensors)
       * [Moisture](/Gepardec/Hogarama/wiki/Moisture)
   * [Hogajama](/Gepardec/Hogarama/wiki/Hogajama)
+    * [Interfaces](/Gepardec/Hogarama/wiki/Interfaces)
     * [Frontend](/Gepardec/Hogarama/wiki/Frontend)
     * [Backend](/Gepardec/Hogarama/wiki/Backend)
 

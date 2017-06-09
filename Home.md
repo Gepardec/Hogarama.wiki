@@ -4,8 +4,6 @@ Hogarama is a internal project from [Gepardec](http://www.gepardec.com) to exper
 
 One part runs in the [Cloud](/Gepardec/Hogarama/wiki/Cloud), the other is installed on [Raspberry Pi](/Gepardec/Hogarama/wiki/Habarama).
 
-For futher information about the frontend and backend take a look at [Hogajama](/Gepardec/Hogarama/wiki/Hogajama).
-
 ## Architecture
 ![Architecture Sketch](https://cloud.githubusercontent.com/assets/1012746/18584233/af9a7d6a-7c0f-11e6-8bb2-07e6efde5209.jpg)
 

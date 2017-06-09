@@ -2,7 +2,6 @@
   * [Cloud](/Gepardec/Hogarama/wiki/Cloud)
     * [Fluentd](/Gepardec/Hogarama/wiki/Fluentd)
     * [AMQ](/Gepardec/Hogarama/wiki/AMQ)
-    * [JBoss](/Gepardec/Hogarama/wiki/JBoss)
     * [MongoDB](/Gepardec/Hogarama/wiki/MongoDB)
     * [Hogajama](/Gepardec/Hogarama/wiki/Hogajama)
         * [Interfaces](/Gepardec/Hogarama/wiki/Interfaces)

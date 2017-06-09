@@ -8,6 +8,7 @@
         * [Frontend](/Gepardec/Hogarama/wiki/Frontend)
         * [Backend](/Gepardec/Hogarama/wiki/Backend)
     * [Jenkins](Jenkins)
+    * [OpenShift Templates](OpenShift Tempaltes)
   * [Habarama](/Gepardec/Hogarama/wiki/Habarama)
     * [Raspberry Pi](/Gepardec/Hogarama/wiki/Raspberry)
     * [Sensors](/Gepardec/Hogarama/wiki/Sensors)

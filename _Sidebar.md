@@ -7,7 +7,7 @@
         * [Interfaces](/Gepardec/Hogarama/wiki/Interfaces)
         * [Frontend](/Gepardec/Hogarama/wiki/Frontend)
         * [Backend](/Gepardec/Hogarama/wiki/Backend)
-    * [Jenkins](/Jenkins)
+    * [Jenkins](Jenkins)
   * [Habarama](/Gepardec/Hogarama/wiki/Habarama)
     * [Raspberry Pi](/Gepardec/Hogarama/wiki/Raspberry)
     * [Sensors](/Gepardec/Hogarama/wiki/Sensors)

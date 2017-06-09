@@ -4,12 +4,13 @@
     * [AMQ](/Gepardec/Hogarama/wiki/AMQ)
     * [JBoss](/Gepardec/Hogarama/wiki/JBoss)
     * [MongoDB](/Gepardec/Hogarama/wiki/MongoDB)
+    * [Hogajama](/Gepardec/Hogarama/wiki/Hogajama)
+        * [Interfaces](/Gepardec/Hogarama/wiki/Interfaces)
+        * [Frontend](/Gepardec/Hogarama/wiki/Frontend)
+        * [Backend](/Gepardec/Hogarama/wiki/Backend)
   * [Habarama](/Gepardec/Hogarama/wiki/Habarama)
     * [Raspberry Pi](/Gepardec/Hogarama/wiki/Raspberry)
     * [Sensors](/Gepardec/Hogarama/wiki/Sensors)
       * [Moisture](/Gepardec/Hogarama/wiki/Moisture)
-  * [Hogajama](/Gepardec/Hogarama/wiki/Hogajama)
-    * [Interfaces](/Gepardec/Hogarama/wiki/Interfaces)
-    * [Frontend](/Gepardec/Hogarama/wiki/Frontend)
-    * [Backend](/Gepardec/Hogarama/wiki/Backend)
+  
 

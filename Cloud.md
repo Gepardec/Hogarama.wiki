@@ -1,0 +1,1 @@
+The Cloud is based on the OpenShift system.

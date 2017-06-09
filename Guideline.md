@@ -3,7 +3,7 @@
 Tabula rasa: Backup of the current wiki and removal.
 
 ## Proposal
-Create a rough outline of the new wiki with a hierarchical structure (cf. sitemaps) with a few main “nodes” (entries) containing “zoomable” links into details (cf. [the sidebar](_Sidebar/edit)).
+Create a rough outline of the new wiki with a hierarchical structure (cf. sitemaps) with a few main “nodes” (entries) containing “zoomable” links into details (cf. [the sidebar](_Sidebar/_edit)).
 
 ## Concepts
 ### Documentation First!

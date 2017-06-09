@@ -3,6 +3,7 @@
 ## How create templates from an existing project (per component):
 
 Save the deployment config:
+
     oc export dc/name_of_the_deployment_config --as-template=name_of_the_deployment_config > name_of_the_deployment_config_template.yaml  ---> Deployment configuration template
 
 Save the service config:

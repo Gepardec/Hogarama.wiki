@@ -1,6 +1,6 @@
 Welcome to the Hogarama wiki!
 
-Hogarama is a internal project from [Gepardec](http://www.gepardec.com) to experiment with some technologies.
+Hogarama is an internal project from [Gepardec](http://www.gepardec.com) to experiment with some technologies.
 
 One part runs in the [Cloud](/Gepardec/Hogarama/wiki/Cloud), the other is installed on [Raspberry Pi](/Gepardec/Hogarama/wiki/Habarama).
 

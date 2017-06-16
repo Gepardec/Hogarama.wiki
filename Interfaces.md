@@ -16,7 +16,7 @@ Resultset can be limited by
 * sensor name: add ?sensor=yourSensorName
 * from: add ?from=startDateAndTime
 * to: add ?to=endDateAndTime
-* concatenate several ... with &
+* concatenate several constraints with &
 
 For example: 
 * https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/allData?maxNumber=10&sensor=Pflanze

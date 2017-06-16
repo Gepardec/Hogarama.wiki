@@ -14,6 +14,10 @@ https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/allData
 Resultset can be limited by 
 * maximum number of data points: add ?maxNumber=yourNumber
 * sensor name: add ?sensor=yourSensorName
-* both: add ?maxNumber=yourNumber&&sensor=yourSensorName
+* from: add ?from=startDateAndTime
+* to: add ?to=endDateAndTime
+* concatenate several ... with &
 
-For example: https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/allData?maxNumber=10&&sensor=Pflanze
+For example: 
+* https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/allData?maxNumber=10&sensor=Pflanze
+* https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/allData?from=05%2F12%2F2017%2008%3A30&to=05%2F12%2F2017%2008%3A40

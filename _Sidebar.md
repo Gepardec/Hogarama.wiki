@@ -11,7 +11,7 @@
     * [OpenShift Templates](OpenShift-Templates)
   * [Habarama](/Gepardec/Hogarama/wiki/Habarama)
     * [Raspberry Pi](/Gepardec/Hogarama/wiki/Raspberry)
-        * [Setup](/Gepardec/Hogarama/wiki/Raspberry/Setup)
+        * [Setup](/Gepardec/Hogarama/wiki/Setup)
     * [Sensors](/Gepardec/Hogarama/wiki/Sensors)
       * [Moisture](/Gepardec/Hogarama/wiki/Moisture)
   

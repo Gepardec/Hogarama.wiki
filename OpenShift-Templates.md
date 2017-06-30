@@ -30,11 +30,11 @@ Save the buildconfigs:
     oc export bc/name_of_the_bc --as-template=name_of_the_bc > name_of_the_bc_template.yaml
 
 Save the imagestreams:
-    oc export imagestreams/name_of_the_is --as-template=name_of_the_is > name_of_the_is_temaplte.yaml
+    oc export is/name_of_the_is --as-template=name_of_the_is > name_of_the_is_temaplte.yaml
 
 ## How create a full-template from an existing project: (You should change the project!)
 
-    oc export svc,dc,pvc,secret,route,bc,imagestreams --as-template=name_of_the_template > name_of_the_template.yaml
+    oc export svc,dc,pvc,secret,route,bc,is --as-template=name_of_the_template > name_of_the_template.yaml
 
 How can you create a project from a template:
 

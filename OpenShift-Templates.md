@@ -34,7 +34,7 @@ Save the imagestreams:
 
 ## How create a full-template from an existing project: (You should change the project!)
 
-    oc export svc,dc,pvc,secret,route,bc,is --as-template=name_of_the_template > name_of_the_template.yaml
+    oc export svc,dc,pvc,secret,route --as-template=name_of_the_template > name_of_the_template.yaml
 
 How can you create a project from a template:
 

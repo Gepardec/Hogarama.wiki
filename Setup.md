@@ -7,9 +7,9 @@ Console:
 * sudo umount /run/media/<username>/* (unmouts the Filesystems)
 * unzip <Filename>.zip downloaded File
 * parted <image_name>.img
-** unit B
-** print 
-** The partition-tables are shown, with number 1 and 2.
+   * unit B
+   * print 
+   * The partition-tables are shown, with number 1 and 2.
 * ^C to break out
 * mkdir boot (create directory for the system)
 * sudo mount -o loop,offset=4194304 <imageName>.img boot (The offset is the same number as the beginningbyte of the partition 1)

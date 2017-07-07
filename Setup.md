@@ -14,11 +14,11 @@ Console:
 * mkdir boot (create directory for the system)
 * sudo mount -o loop,offset=4194304 <imageName>.img boot (The offset is the same number as the beginningbyte of the partition 1)
 * cd boot, touch ssh (create a ssh-File for the possibility to connect to raspi via ssh)
-* cd .., sudo umount boot
+* cd .. && sudo umount boot
 * sudo mount -o loop,offset=47185920 <imageName>.img boot (The offset is the same number as the beginningbyte of the partition 2)
 * cd boot
 * sudo vi /etc/wpa_supplicant/wpa_supplicant.conf (Change the configuration for the wifi
-
+```
 country=GB
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
@@ -37,7 +37,9 @@ network={
         priority=1
 }
 //change SSID and PASSWORD!
-* cd <Download-Directory>, sudo umount boot
+```
+
+* cd .. && sudo umount boot
 * df (shows that nothing is mounted)
 * sudo dd if=2017-04-10-raspbian-jessie-lite.img of=/dev/mmcblk0 status=progress
 * sync

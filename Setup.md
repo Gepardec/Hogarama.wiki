@@ -1,3 +1,8 @@
+### Gepardec Intern
+* A configured image is provided on the NAS: Gepardec/Hogarama/raspbian_ssh_enabled_wifi_configured.img
+* Copy the image to the sd-card: sudo dd if=raspbian_ssh_enabled_wifi_configured.img of=/dev/mmcblk0 status=progress
+
+### From Scratch
 Download raspberrian (with or without GUI)
 https://www.raspberrypi.org/downloads/raspbian/
 Put the sd-card into the laptop.

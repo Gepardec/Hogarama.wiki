@@ -40,6 +40,12 @@ How can you create a project from a template:
 
     oc create -f name_of_the_template_file.yaml -n name_of_the_project
 
+## How can you create a new hogarama instance from a template:
+
+Create a new project
+
+`oc process -f ${HOGARAMA_HOME}/template/hogarama_template_with_routes.yaml STAGE=your-instance-name | oc create -f -`
+
 ## Credentials
 
 Credentials (e.g. AMQ username and passwd) will be generated when you deploy a template.

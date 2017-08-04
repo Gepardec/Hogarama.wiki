@@ -40,7 +40,7 @@ How can you create a project from a template:
 
     oc create -f name_of_the_template_file.yaml -n name_of_the_project
 
-## How can you create a new hogarama instance from a template:
+## How to create a new hogarama instance from a template:
 
 Create a new project
 

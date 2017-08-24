@@ -14,6 +14,10 @@ The project consists of three main parts:
 * Cloud control server
 * Client application
 
+### Components
+
+![hogaramacomponents](https://user-images.githubusercontent.com/1012746/29689512-c28a01f8-8923-11e7-861e-83cba9031d74.png)
+
 ### Requirements
 
 1. The cloud app provides services for multiple tenants

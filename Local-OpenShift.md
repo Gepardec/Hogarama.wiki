@@ -1,5 +1,7 @@
-## Overview
+# Overview
 This section describes how a local OpenShift instance can be started, followed by creating a new project from a Hogarama-template. The goal is to have a running OpenShift instance with a complete Hogarama-project.
+
+# Using the OpenShift Client
 
 ## Prerequisites
 OpenShift Client needs to be installed and [configured](https://github.com/openshift/origin/blob/master/docs/cluster_up_down.md#getting-started).
@@ -10,7 +12,7 @@ OpenShift Client needs to be installed and [configured](https://github.com/opens
 ### Insert test-data
 Sensor data can be inserted into the MongoDB via the script `${HOGARAMA_HOME_DIR}/template/testdata/remote-insert-data.sh`
 
-###
+### Build from local source
 If you want to build hogajama from your local source instead of the GitHub-repository, use `${HOGARAMA_HOME_DIR}/template/local_openshift/s2i_hogajama.sh`
 
 

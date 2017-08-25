@@ -9,6 +9,7 @@
         * [Backend](/Gepardec/Hogarama/wiki/Backend)
     * [Jenkins](Jenkins)
     * [OpenShift Templates](OpenShift-Templates)
+        * [Local OpenShift](/Gepardec/Hogarama/wiki/Local-OpenShift-with-oc-cluster-up)
   * [Habarama](/Gepardec/Hogarama/wiki/Habarama)
     * [Raspberry Pi](/Gepardec/Hogarama/wiki/Raspberry)
         * [Setup](/Gepardec/Hogarama/wiki/Setup)

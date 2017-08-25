@@ -44,7 +44,9 @@ How can you create a project from a template:
 
 Create a new project
 
-`oc process -f ${HOGARAMA_HOME}/template/hogarama_template_with_routes.yaml STAGE=your-instance-name | oc create -f -`
+`OPENSHIFT_TOKEN=$(oc whoami -t)`
+
+`oc process -f ${HOGARAMA_HOME}/template/hogarama_template_with_routes.yaml STAGE=your-instance-name OPENSHIFT_AUTH_TOKEN=$OPENSHIFT_TOKEN | oc create -f -`
 
 ## Credentials
 

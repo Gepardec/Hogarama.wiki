@@ -297,5 +297,169 @@ minishift logs
 oc get svc -n default
 ```
 
-# Installing JBoss Development Studio in OpenShift Pod
+# Installing JBoss Development Studio in OpenShift Pod (Linux - automatic)
 
+* Download the InstallFiles Folder
+* Move Folder to desired installation directory
+* Run initGuaca.sh
+* If this doesn't work install it manually
+
+# Installing JBoss Development Studio in OpenShift Pod (Linux - manually)
+
+First, create a project for guacamole within the OpenShift Container Platform.
+
+```
+oc new-project guacamole
+```
+
+A persistent MySQL instance stores guacamole data including users and their credentials. Create the guacamole MySQL instance and then modify it to use a persistent volume. The MySQL database persists users and connection parameters within guacamole.
+
+```
+oc new-app mysql MYSQL_USER=guacamole MYSQL_PASSWORD=guacamole \
+    MYSQL_DATABASE=guacamole
+oc volume dc/mysql --add --name=mysql-volume-1 -t pvc \
+    --claim-name=mysql-data --claim-size=1G --overwrite
+```
+
+The guacamole image includes helper scripts for database initialization. Run the guacamole image to create a database initialization script for the MySQL database. Use the oc run command to run the image with an alternative start command.
+
+```
+oc run guacamole --image=rlucentesejboss/guacamole --restart=Never \
+    --command -- /opt/guacamole/bin/initdb.sh --mysql 
+```
+
+The initdb.sh command runs within a pod named guacamole. When the command completes, the MySQL initialization script will be in the container log. Put the initialization script into a SQL file and remove the pod.
+
+```
+oc logs guacamole > initdb.sql
+oc delete pod guacamole
+```
+
+At this point, the MySQL pod should be fully running, but it may have restarted due to the deployment configuration change to add the persistent volume claim. Get the list of running pods to determine the pod-id for MySQL.
+
+```
+oc get pods
+```
+
+Identify the path to the MySQL client application within the pod. To do that, type the following:
+
+```
+oc rsh mysql-<pod-id>
+echo $PATH | cut -d: -f1
+exit
+```
+
+Use the pod-id and the executable path from the above command to initialize the guacamole database:
+
+```
+oc rsh mysql-<pod id> <exec-path>/mysql -h 127.0.0.1 -P 3306 \
+    -u guacamole -pguacamole guacamole < initdb.sql
+```
+
+The above line initializes the MySQL database with all of the tables and artifacts required to support guacamole. Once the database is initialized, create an application where both guacamole and guacd are in a single pod. The additional parameters will connect guacamole to its database.
+
+```
+oc new-app rlucentesejboss/guacamole+guacamole/guacd \
+    --name=holy \
+    GUACAMOLE_HOME=/home/guacamole/.guacamole \
+    GUACD_HOSTNAME=127.0.0.1 \
+    GUACD_PORT=4822 \
+    MYSQL_HOSTNAME=mysql.guacamole.svc.cluster.local \
+    MYSQL_PORT=3306 \
+    MYSQL_DATABASE=guacamole \
+    MYSQL_USER=guacamole \
+    MYSQL_PASSWORD=guacamole
+```
+
+The last thing to do is expose a route for the guacamole application.
+
+```
+oc expose service holy --port=8080 --path=/guacamole
+oc logout
+```
+
+## Creating a User
+
+Browse the the guacamole application. On the CDK, the URL is holy-guacamole.192.168.99.100.nip.io/guacamole. Make sure that the URL is appropriate for your environment. The login page for guacamole will appear. Use the default username and password of guacadmin/guacadmin as shown.
+
+Once logged in, go to the upper right hand corner and select "guacadmin -> Settings" in the drop down menu, as shown.
+
+Select the "Users" tab and then click the "New User" button.
+
+Set the username and password to whatever you desire. As an administrator, you can create multiple user accounts that can use guacamole to connect to their own instances of JBoss Developer Studio. Also, grant the permissions "Create new connections" and "Change own password". Click "Save" to add the user.
+
+Log out of the guacamole web application.
+
+## Building the JBDS Application
+
+As an OCP administrator, build the JBoss Developer Studio container image and place the imagestream in the openshift namespace so that all users can access it. To limit the size of the container image, the JBDS installer file is downloaded at build time and then deleted after use.
+
+Get the appropriate URL for the JBoss Developer Studio installer. This has been tested against version 10.4.0.GA of the installer. To get the URL, browse to https://developers.redhat.com/products/devstudio/download/.
+
+Click the Stand-Alone download link for version 10.4.0.GA, as shown.
+
+The web site will prompt you to log in. Use your credentials (or register if you haven't yet done so) and then cancel the download when it starts. Within the "Thank you..." box on the page, copy the link location for direct link, as shown.
+
+Build the image and create the imagestream. Make sure to paste the direct link URL as directed in the command below.
+
+```
+oc login https://192.168.99.100:8443 -u system:admin
+
+oc project openshift
+
+oc new-build https://github.com/rlucente-se-jboss/jbds-via-html5 \
+    --name=jbds --strategy=docker
+oc cancel-build jbds-1
+oc start-build jbds \
+    -e JBDS_JAR=devstudio-10.4.0.GA-installer-standalone.jar \
+    -e INSTALLER_URL=<direct-link-URL>
+```
+
+This will take some time to build the container image. It's possible that the download link may timeout before the build completes. If this happens, you can directly download the file and make it available to the build by running the following command in the same directory as the file:
+
+```
+python3 -m http.server 8000
+```
+
+Next, use a URL appropriate for your VM host. In my case, the direct-link-URL for the oc start-build ... command would be http://192.168.99.1:8000/devstudio-10.4.0.GA-installer-standalone.jar. Log out once the build completes.
+
+```
+oc logout
+```
+
+The above commands have added the imagestream jbds to the openshift namespace. Now any user can instantiate their own instance of JBoss Developer Studio.
+
+## Instantiate the JBDS Container
+
+Each user simply provisions a JBDS container instance and then grants guacamole permission to view it. Execute the commands below:
+
+```
+oc login https://192.168.99.100:8443 -u developer
+oc new-project someproject
+oc policy add-role-to-user view system:serviceaccount:guacamole:default
+oc new-app jbds
+```
+
+## Access the JBDS Container
+
+A developer can now access the JBoss Developer Studio application via a browser. On the CDK, the URL is holy-guacamole.192.168.99.100.nip.io/guacamole. Make sure that the URL is appropriate for your environment. When presented with the login screen, use the username/password that was created by the guacamole administrator. Once logged in, in the upper right hand corner select "username -> Settings", as shown.
+
+Select the "Connections" tab and then click the "New Connection" button.
+
+Set the following parameters:
+
+* Parameter 	Value
+
+* Name 	        jbds
+
+* Hostname 	jbds.someproject.svc.cluster.local
+
+* Port 	        5901
+
+* Password 	VNCPASS
+
+Click "Save" to add the connection.
+
+In the upper right hand corner, select "username -> jbds" to open the connection.
+
+JBoss Developer Studio will appear within the browser window.

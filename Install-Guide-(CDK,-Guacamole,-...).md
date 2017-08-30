@@ -306,6 +306,8 @@ oc get svc -n default
 
 # Installing JBoss Development Studio in OpenShift Pod (Linux - manually)
 
+Original tutorial: https://github.com/rlucente-se-jboss/jbds-via-html5
+
 First, create a project for guacamole within the OpenShift Container Platform.
 
 ```

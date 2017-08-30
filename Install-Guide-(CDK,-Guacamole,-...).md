@@ -458,3 +458,15 @@ Click "Save" to add the connection.
 In the upper right hand corner, select "username -> jbds" to open the connection.
 
 JBoss Developer Studio will appear within the browser window.
+
+# Access JBoss Developer Studio without Browser
+
+Download the VNC Viewer with the following Link: https://www.realvnc.com/en/connect/download/viewer/
+
+Open a Console and type:
+```
+oc port-forward jbds-4-xr19c 8050:5901
+```
+where 'jbds-4-xr19c' is the running pod in 'someproject', '8050' is the open port from the outside and '5901' is the port for the VNC protocol - so the local port where it is routed to in OpenShift.
+
+Now you can open the VNC Viewer and make a new Connection to 127.0.0.1:8050

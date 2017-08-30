@@ -1,9 +1,9 @@
 # Install the CDK (Linux - automatic)
 
-* Download the InstallFiles Folder
-* Move Folder to desired installation directory
-* Run init.sh
-* If this doesn't work install the CDK manually
+1. Download the InstallFiles Folder
+1. Move Folder to desired installation directory
+1. Run init.sh
+1. If this doesn't work install the CDK manually
 
 ### Install the CDK (Linux - manually)
 Download CDK:

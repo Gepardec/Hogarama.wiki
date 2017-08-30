@@ -9,6 +9,7 @@
 Download CDK:
 * https://developers.redhat.com/products/cdk/download/
 * https://access.redhat.com/documentation/en-us/red_hat_container_development_kit/3.0/html/installation_guide/installation-overview
+
 Does BIOS Support Hardware Virtualization? (https://fedoraproject.org/wiki/Getting_started_with_virtualization)
 
 ```
@@ -52,7 +53,7 @@ systemctl enable libvirtd
 
 systemctl start libvirtd
 
-Check Status: systemctl status libvirtd
+systemctl status libvirtd
 
 echo $USER
 

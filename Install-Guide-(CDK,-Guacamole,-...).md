@@ -449,11 +449,8 @@ Select the "Connections" tab and then click the "New Connection" button.
 Set the following parameters:
 
 * Name:         jbds
-
 * Hostname: 	jbds.someproject.svc.cluster.local
-
 * Port:	        5901
-
 * Password: 	VNCPASS
 
 Click "Save" to add the connection.

@@ -399,9 +399,9 @@ oc logout
 
 ## Creating a User
 
-Browse the the guacamole application. On the CDK, the URL is holy-guacamole.192.168.99.100.nip.io/guacamole. Make sure that the URL is appropriate for your environment. The login page for guacamole will appear. Use the default username and password of guacadmin/guacadmin as shown.
+Browse the the guacamole application. On the CDK, the URL is holy-guacamole.192.168.99.100.nip.io/guacamole. Make sure that the URL is appropriate for your environment. The login page for guacamole will appear. Use the default username and password of guacadmin/guacadmin.
 
-Once logged in, go to the upper right hand corner and select "guacadmin -> Settings" in the drop down menu, as shown.
+Once logged in, go to the upper right hand corner and select "guacadmin -> Settings" in the drop down menu.
 
 Select the "Users" tab and then click the "New User" button.
 
@@ -415,9 +415,9 @@ As an OCP administrator, build the JBoss Developer Studio container image and pl
 
 Get the appropriate URL for the JBoss Developer Studio installer. This has been tested against version 10.4.0.GA of the installer. To get the URL, browse to https://developers.redhat.com/products/devstudio/download/.
 
-Click the Stand-Alone download link for version 10.4.0.GA, as shown.
+Click the Stand-Alone download link for version 10.4.0.GA.
 
-The web site will prompt you to log in. Use your credentials (or register if you haven't yet done so) and then cancel the download when it starts. Within the "Thank you..." box on the page, copy the link location for direct link, as shown.
+The web site will prompt you to log in. Use your credentials (or register if you haven't yet done so) and then cancel the download when it starts. Within the "Thank you..." box on the page, copy the link location for direct link.
 
 Build the image and create the imagestream. Make sure to paste the direct link URL as directed in the command below.
 
@@ -461,7 +461,7 @@ oc new-app jbds
 
 ## Access the JBDS Container
 
-A developer can now access the JBoss Developer Studio application via a browser. On the CDK, the URL is holy-guacamole.192.168.99.100.nip.io/guacamole. Make sure that the URL is appropriate for your environment. When presented with the login screen, use the username/password that was created by the guacamole administrator. Once logged in, in the upper right hand corner select "username -> Settings", as shown.
+A developer can now access the JBoss Developer Studio application via a browser. On the CDK, the URL is holy-guacamole.192.168.99.100.nip.io/guacamole. Make sure that the URL is appropriate for your environment. When presented with the login screen, use the username/password that was created by the guacamole administrator. Once logged in, in the upper right hand corner select "username -> Settings".
 
 Select the "Connections" tab and then click the "New Connection" button.
 

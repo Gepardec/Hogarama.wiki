@@ -10,27 +10,27 @@ Download CDK:
 * https://developers.redhat.com/products/cdk/download/
 * https://access.redhat.com/documentation/en-us/red_hat_container_development_kit/3.0/html/installation_guide/installation-overview
 
-Does BIOS Support Hardware Virtualization? (https://fedoraproject.org/wiki/Getting_started_with_virtualization)
+First check if the BIOS supports hardware virtualization by entering the following command in a terminal window:
 
 ```
 lsmod | grep kvm
 ```
 
-### for Intel-Processors
+Depending on your processor the output should be one of the following:
 
+**Intel**
 ```
 kvm
 kvm_intel
 ```
 
-### for AMD-Processors
-
+**AMD**
 ```
 kvm
 Kvm_amd
 ```
 
-If not, turn it on in BIOS
+If the output doesn't look like this for you, you need to inform yourself how to turn on hardware virtualization in your BIOS.
 
 ## Installing KVM Driver (https://fedoraproject.org/wiki/Getting_started_with_virtualization)
 
@@ -52,11 +52,14 @@ dnf install @virtualization
 systemctl enable libvirtd
 
 systemctl start libvirtd
+```
 
+Check if the KVM driver is running:
+```
 systemctl status libvirtd
+```
 
-echo $USER
-
+```
 usermod -a -G libvirt $USER
 ```
 
@@ -72,35 +75,48 @@ sudo chmod u+s /usr/local/bin/docker-machine-driver-xhyve
 
 ## Installing CDK:
 
-Create File /etc/yum/repos.d/rh-devsuite.repo:
-
-> [rh-devsuite]
->
-> name=Red Hat Developemnt Suite RPMs
->
-> baseurl=file://opt/rh-devsuite-repo/
->
-> gpgkey=https://www.redhat.com/security/data/a5787476.txt
->
-> enabled=1
->
-> gpgcheck=1
+Create File /etc/yum/repos.d/rh-devsuite.repo
 
 ```
+sudo touch /etc/yum/repos.d/rh-devsuite.repo
+sudo chmod ug+rw /etc/yum/repos.d/rh-devsuite.repo
+gedit ug+rw /etc/yum/repos.d/rh-devsuite.repo
+```
+
+Now copy the following in the file
+```
+[rh-devsuite]
+name=Red Hat Developemnt Suite RPMs
+baseurl=file://opt/rh-devsuite-repo/
+gpgkey=https://www.redhat.com/security/data/a5787476.txt
+enabled=1
+gpgcheck=1
+```
+
+Create link to the minishift file in a directory which is in $PATH
+```
 sudo ln -s /var/lib/cdk-minishift-3.0.0/minishift /usr/bin/minishift
+```
 
+Setup minishift
+```
 minishift setup-cdk --force --default-vm-driver="kvm"
+```
 
+Create link to the oc file in a directory which is in $PATH
+```
 sudo ln -s /home/$(whoami)/.minishift/cache/oc/v3.5.5.8/oc /usr/bin/oc
 ```
 
-### On RHEL: 
-
+**If you are on RHEL** enter the following command in a terminal window
 ```
 minishift oc-env
 ```
 
 ### Register VM:
+
+There are two options to start the CDK:
+The first is by storing the login username and password in global variables
 
 ```
 export MINISHIFT_USERNAME=<Red_Hat_username>
@@ -110,6 +126,7 @@ minishift start
 
 **OR**
 
+The second way is by giving the username and password as parameters to the minishift start command
 ```
 minishift --username=<Red Hat username> --password=<Red Hat password> start
 ```
@@ -137,7 +154,7 @@ sudo systemctl start docker.service
 ```
 sudo dockerd
 ```
-
+Docker needs to be running in the background.
 
 # Install the CDK (MAC - manually)
 _Note that you need to have the root user enabled_ 

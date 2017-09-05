@@ -32,7 +32,7 @@ Save the buildconfigs:
 Save the imagestreams:
     oc export is/name_of_the_is --as-template=name_of_the_is > name_of_the_is_temaplte.yaml
 
-## How create a full-template from an existing project: (You should change the project!)
+## How to create a full-template from an existing project: (You should change the project!)
 
     oc export svc,dc,pvc,secret,route --as-template=name_of_the_template > name_of_the_template.yaml
 

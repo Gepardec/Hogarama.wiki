@@ -1,4 +1,8 @@
 * [Hogarama](/Gepardec/Hogarama/wiki/)
+  * [Cloud](/Gepardec/Hogarama/wiki/Setup-Guide)
+    * [Cloud](/Gepardec/Hogarama/wiki/Setup-Local-Development-Environment)
+    * [Cloud](/Gepardec/Hogarama/wiki/Develop)
+    * [Cloud](/Gepardec/Hogarama/wiki/Deploy)
   * [Cloud](/Gepardec/Hogarama/wiki/Cloud)
     * [Fluentd](/Gepardec/Hogarama/wiki/Fluentd)
     * [AMQ](/Gepardec/Hogarama/wiki/AMQ)

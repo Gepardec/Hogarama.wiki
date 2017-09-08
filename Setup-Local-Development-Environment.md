@@ -318,6 +318,13 @@ oc get svc -n default
 
 * Download the InstallFiles Folder
 * Move Folder to desired installation directory
+* Run initGuacaWithYaml.sh
+* If this doesn't work install it manually
+
+# Installing JBoss Development Studio in OpenShift Pod (Linux - automatic Ver 2)
+
+* Download the InstallFiles Folder
+* Move Folder to desired installation directory
 * Run initGuaca.sh
 * If this doesn't work install it manually
 

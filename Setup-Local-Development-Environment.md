@@ -261,6 +261,15 @@ oc status
 
 The output will show you the URL where the service is running (e.g. http://nodejs-ex-myproject.192.168.64.2.nip.io)
 
+
+# Building Hogarama locally (automatic)
+
+1. Download the GitHub Project as zip
+1. Unzip it on your machine in a desired directory
+1. Navigate in the template folder
+1. Navigate to local_openshift
+1. run startAll.sh
+
 # Building Hogarama locally
 
 1. Download the GitHub Project as zip
@@ -292,6 +301,11 @@ docker push 172.30.1.1:5000/hogarama/debian:stretch-slim
 
 ```
 Hogarama-master/template$ ./insert-data.sh
+```
+OR 
+
+```
+Hogarama-master/template$ ./remote-insert-data.sh
 ```
 
 # Useful commands

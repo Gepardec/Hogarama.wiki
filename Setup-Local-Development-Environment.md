@@ -270,7 +270,7 @@ The output will show you the URL where the service is running (e.g. http://nodej
 ```
 oc login -u system:admin
 oc policy add-role-to-user system:image-pusher developer
-cd /Users/ckofler/GitHub/Hogarama/template/local_openshift
+cd <Hogarama_Home>/Hogarama/template/local_openshift
 oc create -f alltemplates.yaml -n openshift
 oc create -f hogaramaimagestreams.yaml -n openshift
 oc login -u developer

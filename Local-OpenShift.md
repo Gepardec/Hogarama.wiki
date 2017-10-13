@@ -4,7 +4,9 @@ This section describes how a local OpenShift instance can be started, followed b
 # Using the OpenShift Client
 
 ## Prerequisites
-OpenShift Client needs to be installed and [configured](https://github.com/openshift/origin/blob/master/docs/cluster_up_down.md#getting-started).
+* [Docker with IPv6](https://docs.docker.com/engine/userguide/networking/default_network/ipv6/)
+ > Start docker daemon with `--ipv6` flag.
+* OpenShift Client needs to be installed and [configured](https://github.com/openshift/origin/blob/master/docs/cluster_up_down.md#getting-started).
 
 ## Hogarama from template
 `${HOGARAMA_HOME_DIR}/template/local_openshift/startAll.sh` can be used to start a local OpenShift instance, and create a project "hogarama".
@@ -14,7 +16,5 @@ Sensor data can be inserted into the MongoDB via the script `${HOGARAMA_HOME_DIR
 
 ### Build from local source
 If you want to build hogajama from your local source instead of the GitHub-repository, use `${HOGARAMA_HOME_DIR}/template/local_openshift/s2i_hogajama.sh`
-
-
 
 

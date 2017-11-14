@@ -5,6 +5,9 @@
 
 The Swagger definition can be found in [hogajama.swagger.yaml](https://github.com/Gepardec/Hogarama/blob/master/Hogajama/hogajama-interfaces/src/main/swagger/hogajama.swagger.yaml)
 
+#### Hints and Remarks for Swagger
+Using the plugin was a little tricky since the plugin creates more classes than needed, e.g templates for the implementation. In order to fix this we had to configure a special ignore-file. The plugin also seems not to add the generated classes directory to the source directory unless the configuration points to the right directory. Therefore be careful with the configuration. See pom.xml in REST-project for the configuration.
+
 ## Usage
 Sensor Data is stored in [MongoDB](/Gepardec/Hogarama/wiki/MongoDB).
 The following data can be retrieved over REST services:

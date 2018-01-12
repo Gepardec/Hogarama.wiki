@@ -1,10 +1,10 @@
-Raspberry take care of sending data to the Cloud. The connection has following parts:
+Raspberry takes care of sending data to the Cloud. The connection has following parts:
 * RaspberryPi with sensor: Reads data from the real world.
 * Client: Transforms input from Raspberry pins to Hogajama accepted format.  
 * MQTT Broker: MQTT is used as a transport protocol between the Client and Hogajama. 
 * Hogajama: Stores data und displays it to the users.
 
-# Hogajama message format:
+# Hogajama message format
 ```
 {
   "sensorName": <sensorName>,
@@ -16,5 +16,23 @@ Raspberry take care of sending data to the Cloud. The connection has following p
 ```
 
 # Client
+
+Located in `$project-repository/Habarama/client/python/plant.py`. 
+
+## Requirements
+
+* Enabled hardware SPI
+* Python dependencies: 
+   * build-essential
+   * python-pip
+   * python-dev
+   * python-smbus
+* [Adafruit_Python_GPIO](https://github.com/adafruit/Adafruit_Python_GPIO.git)
+* [Adafruit_Python_MCP3008](https://github.com/adafruit/Adafruit_Python_MCP3008.git)
+* [eclipse/paho.mqtt.python](https://github.com/eclipse/paho.mqtt.python.git)
+
+## Configuration
+
+
 
 # MQTT Broker connection

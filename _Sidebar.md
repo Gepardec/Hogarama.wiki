@@ -20,5 +20,6 @@
     * [Sensors](/Gepardec/Hogarama/wiki/Sensors)
       * [Moisture](/Gepardec/Hogarama/wiki/Moisture)
   * [Presenation Usecases](/Gepardec/Hogarama/wiki/PresentationUsecases)
+  * [Git Commit Message Guideline](/Gepardec/Hogarama/wiki/GitCommitMessageGuideline)
   
 

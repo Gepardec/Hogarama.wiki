@@ -33,6 +33,25 @@ Located in `$project-repository/Habarama/client/python/plant.py`.
 
 ## Configuration
 
+The client reads configuration form `habarama.json` located in current working directory.
 
+### habarama.json format
+```
+{
+  "brokerUrls": ["broker1", "broker2"],
+  "sensors": [
+    {
+      "name": "<sensor.name>",
+      "type": "<sensor.type>",
+      "location": "<sensor.location>",
+      "channel": <sensor.channel>,
+      "pin": <sensor.pin>
+    }
+  ]
+}
+``` 
+
+* `brokerUrls `: array of MQTT broker URLs
+* ``
 
 # MQTT Broker connection

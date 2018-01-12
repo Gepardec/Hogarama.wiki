@@ -51,11 +51,11 @@ The client reads configuration form `habarama.json` located in current working d
 }
 ``` 
 
-* `brokerUrls `: array of MQTT broker URLs
+* `brokerUrls `: Array of MQTT broker URLs.
 * `sensor.name`: Unique name for sensor for given location and type. Type: String
 * `sensor.type`: Describes which kind of values the sensor reads. Type: String
 * `sensor.location`: Where is sensor located. Type: String
-* `channel`: Type: Number
+* `channel`: The channel on MCP3008 chip. Type: Number
 * `pin`: To which pin is the sensor connected. Type: Number
 
 # MQTT Broker connection

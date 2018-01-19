@@ -1,3 +1,11 @@
+## Easy way
+* Choose your favorite linux distribution for Raspberry PI. We recommend raspberrian.
+* Connect your raspberry or raspberries to network using cable.
+* Find out IPs addresses of raspberries
+* Modify `$project-repository/Habarama/ansible/hosts/network_setup_hosts/hosts` to fit your configuration
+* Run: `ansible-playbook -i $project-repository/Habarama/ansible/hosts/network_setup_hosts/hosts_test $project-repository/Habarama/ansible/playbooks/raspberry/configureNetwork.yml `
+* Now you are all good to go install [Habarama client](Raspberry)
+
 ### Gepardec Intern
 * A configured image is provided on the NAS: Gepardec/Hogarama/raspbian_ssh_enabled_wifi_configured.img
 * Copy the image to the sd-card: sudo dd if=raspbian_ssh_enabled_wifi_configured.img of=/dev/mmcblk0 status=progress

@@ -11,12 +11,13 @@ Documentation for all working sensors with Habarama is [HERE](Sensors).
 ## Client set-up
 [Ansible](https://www.ansible.com) is used to configure the RaspberryPi and install the client.
 So for example to install the python client do the following:
-* Modify hosts IPs in `$project-repository/Habarama/ansible/hosts`
-* Define broker's URLs and sensor settings in host_vars `$project-repository/Habarama/ansible`
+* Modify hosts IPs ans sensor settings in `$project-repository/Habarama/ansible/hosts/template_hosts`
+* Modify SSH keys in `$project-repository/Habarama/ansible/playbooks/raspberry/updateAuthorizedKeys.yml`
 * Run: 
 ```
 cd $project-repository/Habarama
-ansible-playbook -i ansible/hosts ansible/playbooks/client-python/installSensorClientPython.yml
+ansible-playbook -i ansible/hosts/template_hosts/hosts ansible/playbooks/raspberry/setupRespberry.yml
+ansible-playbook -i ansible/hosts/template_hosts/hosts ansible/playbooks/client-python/installSensorClientPython.yml
 ```
 
 For more configuration possibilities see [Raspberry](Raspberry).

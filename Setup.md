@@ -22,7 +22,7 @@ Console:
 * cd .. && sudo umount boot
 * sudo mount -o loop,offset=47185920 <imageName>.img boot (The offset is the same number as the beginningbyte of the partition 2)
 * cd boot
-* sudo vi /etc/wpa_supplicant/wpa_supplicant.conf (Change the configuration for the wifi
+* sudo vi /etc/wpa_supplicant/wpa_supplicant.conf (Change the configuration for the wifi)
 ```
 country=GB
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev

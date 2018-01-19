@@ -3,7 +3,10 @@
 * Connect your raspberry or raspberries to network using cable.
 * Find out IPs addresses of raspberries
 * Modify `$project-repository/Habarama/ansible/hosts/network_setup_hosts/hosts` to fit your configuration
-* Run: `ansible-playbook -i $project-repository/Habarama/ansible/hosts/network_setup_hosts/hosts_test $project-repository/Habarama/ansible/playbooks/raspberry/configureNetwork.yml `
+* Run: 
+```
+ansible-playbook -i $project-repository/Habarama/ansible/hosts/network_setup_hosts/hosts_test $project-repository/Habarama/ansible/playbooks/raspberry/configureNetwork.yml
+```
 * Now you are all good to go install [Habarama client](Raspberry)
 
 ### Gepardec Intern

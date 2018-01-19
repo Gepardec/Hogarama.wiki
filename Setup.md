@@ -5,7 +5,8 @@
 * Modify `$project-repository/Habarama/ansible/hosts/network_setup_hosts/hosts` to fit your configuration
 * Run: 
 ```
-ansible-playbook -i $project-repository/Habarama/ansible/hosts/network_setup_hosts/hosts_test $project-repository/Habarama/ansible/playbooks/raspberry/configureNetwork.yml
+cd $project-repository/Habarama/ansible
+ansible-playbook -i hosts/network_setup_hosts/hosts_test playbooks/raspberry/configureNetwork.yml
 ```
 * Now you are all good to go install [Habarama client](Raspberry)
 

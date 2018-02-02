@@ -18,6 +18,10 @@ So for example to install the python client do the following:
 cd $project-repository/Habarama
 ansible-playbook -i ansible/hosts/template_hosts/hosts ansible/playbooks/raspberry/setupRespberry.yml
 ansible-playbook -i ansible/hosts/template_hosts/hosts ansible/playbooks/client-python/installSensorClientPython.yml
+cd $project-repository/Habarama/ansible/playbooks/ansible-logrotate
+ansible-playbook -i ../../hosts -e @defaults/main.yml tasks/main.yml
+# Use the following command if you only want to update a specific habarama
+#ansible-playbook -i ../../hosts -e host=habarama1 -e @defaults/main.yml tasks/main.yml
 ```
 
 For more configuration possibilities see [Raspberry](Raspberry).

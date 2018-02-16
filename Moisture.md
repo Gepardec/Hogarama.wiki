@@ -1,4 +1,4 @@
-This page describe how to connect a moisture sensor with analog data output. If you need a digital output you can modify the setup easily.
+This page describes how to connect a moisture sensor with analog data output. If you need a digital output you can modify the setup easily.
 
 A sketch how to connect moisture sensor with the raspberry:
 ![RasberryPi wireing](https://github.com/Gepardec/Hogarama/blob/master/Habarama/raspberry/Sketch.png?raw=true)

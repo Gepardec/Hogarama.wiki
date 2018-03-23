@@ -9,7 +9,11 @@ This section describes how a local OpenShift instance can be started, followed b
 * OpenShift Client needs to be installed and [configured](https://github.com/openshift/origin/blob/master/docs/cluster_up_down.md#getting-started).
 
 ## Hogarama from template
+### Linux
 `${HOGARAMA_HOME_DIR}/template/local_openshift/startAll.sh` can be used to start a local OpenShift instance, and create a project "hogarama".
+
+### Windows
+`${HOGARAMA_HOME_DIR}/template/local_openshift/startAll.cmd` can be used to start a local OpenShift instance, and create a project "hogarama".
 
 ### Insert test-data
 Sensor data can be inserted into the MongoDB via the script `${HOGARAMA_HOME_DIR}/template/testdata/remote-insert-data.sh`

@@ -1,5 +1,3 @@
-# How To Contribute
-
 **First of all: Contributions are welcome!**
 
 To understand why it may take some days until someone is looking at your contributions, here a short description of our process for external contributions

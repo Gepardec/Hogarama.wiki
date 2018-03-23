@@ -16,7 +16,7 @@ So for example to install the python client do the following:
 * Run: 
 ```
 cd $project-repository/Habarama
-ansible-playbook -i ansible/hosts/template_hosts/hosts ansible/playbooks/raspberry/setupRespberry.yml
+ansible-playbook -i ansible/hosts/template_hosts/hosts ansible/playbooks/raspberry/setupRaspberry.yml
 ansible-playbook -i ansible/hosts/template_hosts/hosts ansible/playbooks/client-python/installSensorClientPython.yml
 cd $project-repository/Habarama/ansible/playbooks/ansible-logrotate
 ansible-playbook -i ../../hosts -e @defaults/main.yml tasks/main.yml

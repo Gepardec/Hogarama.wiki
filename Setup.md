@@ -1,5 +1,5 @@
 ## Easy way
-* Choose your favorite linux distribution for Raspberry PI. We recommend raspberrian.
+* Choose your favorite linux distribution for Raspberry PI. We recommend [raspbian](https://www.raspberrypi.org/downloads/raspbian/).
 * Connect your raspberry or raspberries to network using cable.
 * Find out IPs addresses of raspberries
 * Modify `$project-repository/Habarama/ansible/hosts/network_setup_hosts/hosts` to fit your configuration

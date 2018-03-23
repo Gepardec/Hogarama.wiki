@@ -21,6 +21,6 @@
       * [Moisture](/Gepardec/Hogarama/wiki/Moisture)
   * [Presenation Usecases](/Gepardec/Hogarama/wiki/PresentationUsecases)
   * Developer Guideline
-      * [Contributions](Contributions)
+      * [Contributing](Contributing)
       * [Git Commit Message Guideline](/Gepardec/Hogarama/wiki/Git-Commit-Message-Guideline)
   

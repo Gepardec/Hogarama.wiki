@@ -16,9 +16,9 @@ This will create an executable jar under Hogajama/raspberry-pi-mocks-cli/target/
 java -jar hogarama-mock-cli.jar [params]
 ```
 Parameters: 
-* `-c,--configuration <arg>` **required**: Absolute path to configuration file. The file shoud contains key-value pairs in form _key=value_
-* `-t,--testData <arg>` **required**: Absolute path to file with test data
-* `-d,--delayMs <arg>`: Delay between publishings in ms. It overrides the parameter _delayMs_ in configuration file. Default value is 3000.
+* `-c,--configuration <arg>` **required**: Absolute path to configuration file. The file shoud contain key-value pairs in form _key=value_
+* `-t,--testData <arg>` **required**: Absolute path to file with test messages
+* `-d,--delayMs <arg>`: Delay between publishings of single messages in ms. It overrides the parameter _delayMs_ in configuration file. Default value is 3000.
 * `-host,--brokerHost <arg>`: Url to AMQ broker. Overrides the parameter _brokerHost_ in configuration file.
 * `-u,--brokerUsername <arg>`: AMQ username. Overrides the parameter _brokerUsername_ in configuration file.
 * `-p,--brokerPassword <arg>`: AMQ password. Overrides the parameter _brokerPassword_ in configuration file. 

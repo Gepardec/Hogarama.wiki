@@ -1,1 +1,27 @@
 Raspberry PI Mocks CLI imitates messages, that Rapberries send to ActiveMQ using MQTT and allows testing without connecting sensors and real Raspberries.
+
+## Prerequisites
+* JDK 8
+* Maven >=3.3.9
+
+## Build
+Clone Hogarama and build Hogajama/raspberry-pi-mocks-cli with
+```
+mvn clean install
+```
+This will create an executable jar under Hogajama/raspberry-pi-mocks-cli/target/hogarama-mock-cli.jar
+
+## Usage
+```
+java -jar hogarama-mock-cli.jar [params]
+```
+Parameters: 
+* `-c,--configuration <arg>` **required**: Absolute path to configuration file. The file shoud contains key-value pairs in form _key=value_
+* `-t,--testData <arg>` **required**: Absolute path to file with test data
+* `-d,--delayMs <arg>`: Delay between publishings in ms. It overrides the parameter _delayMs_ in configuration file. Default value is 3000.
+* `-host,--brokerHost <arg>`: Url to AMQ broker. Overrides the parameter _brokerHost_ in configuration file.
+* `-u,--brokerUsername <arg>`: AMQ username. Overrides the parameter _brokerUsername_ in configuration file.
+* `-p,--brokerPassword <arg>`: AMQ password. Overrides the parameter _brokerPassword_ in configuration file. 
+* `-topic,--brokerTopic <arg>`: AMQ topic name. Overrides the parameter _brokerTopic_ in configuration file.
+* `-h,--help`: print help message
+

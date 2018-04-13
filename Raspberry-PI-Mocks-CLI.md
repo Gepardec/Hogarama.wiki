@@ -1,0 +1,1 @@
+Raspberry PI Mocks CLI imitates messages, that Rapberries send to ActiveMQ using MQTT and allows testing without connecting sensors and real Raspberries.

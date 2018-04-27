@@ -5,11 +5,11 @@ Raspberry PI Mocks CLI imitates messages, that Rapberries send to ActiveMQ using
 * Maven >=3.3.9
 
 ## Build
-Clone Hogarama and build Hogajama/raspberry-pi-mocks-cli with
+Clone Hogarama and build Habarama/raspberry-pi-mocks/raspberry-pi-mocks-cli with
 ```
 mvn clean install
 ```
-This will create an executable jar under Hogajama/raspberry-pi-mocks-cli/target/hogarama-mock-cli.jar
+This will create an executable jar under Habarama/raspberry-pi-mocks/raspberry-pi-mocks-cli/target/hogarama-mock-cli.jar
 
 ## Usage
 ```

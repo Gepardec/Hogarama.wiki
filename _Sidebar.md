@@ -16,7 +16,7 @@
         * [Local OpenShift](/Gepardec/Hogarama/wiki/Local-OpenShift)
   * [Habarama](/Gepardec/Hogarama/wiki/Habarama)
     * [Raspberry Pi](/Gepardec/Hogarama/wiki/Raspberry)
-        * [Setup](/Gepardec/Hogarama/wiki/Setup)
+        * [Setup](/Gepardec/Hogarama/wiki/Habarama-Setup-Guide)
         * [Mocks](/Gepardec/Hogarama/wiki/Raspberry-PI-Mocks-CLI)
     * [Sensors](/Gepardec/Hogarama/wiki/Sensors)
       * [Moisture](/Gepardec/Hogarama/wiki/Moisture)

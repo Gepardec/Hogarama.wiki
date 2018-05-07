@@ -1,7 +1,7 @@
 Habarama is a part of the Hogarama Project responsible for collecting data and controlling gadgets. It uses [MQTT](http://mqtt.org) to interconnect the [Raspberries](https://www.raspberrypi.org) and [Hogajama](Hogajama) to collect data from sensors. 
 
 ## RasberryPI
-You need a internet connected Raspberry. You can find detailed initial RaspberryPi setup [HERE](Setup).
+You need a internet connected Raspberry. You can find detailed initial RaspberryPi setup [HERE](Habarama-Setup-Guide).
 
 A sketch how to connect the sensors with the raspberry:
 ![RasberryPi wireing](https://github.com/Gepardec/Hogarama/blob/master/Habarama/raspberry/Sketch.png?raw=true)

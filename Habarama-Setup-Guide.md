@@ -60,7 +60,7 @@ Modify the ssh-Keys found in `$project-repository/Habarama/ansible/playbooks/ras
      state: present
      key: "{{ item }}"
    with_items:
-     - https://github.com/thisIsADummy.keys ← THIS SHOULD ALSO POINT TO YOUR GITHUB USER
+     - https://github.com/thisIsADummy.keys < -- THIS SHOULD ALSO POINT TO YOUR GITHUB USER
 ```
 If you want to give other users access to your RaspberryPi or if you have multiple computers that need to have access to your raspberryPi and have their keys stored as a different github users add them.
 

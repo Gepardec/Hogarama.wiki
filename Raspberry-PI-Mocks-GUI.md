@@ -32,4 +32,4 @@ Other optional environment variables:
 * Sensor type
 * Sensor name
 
-After click on "Run" the application sends a message with given parameters to AMQ every 3 seconds. Click on "Stop" in order to break sending.
+After click on "Run" the application sends messages with given parameters to AMQ every 3 seconds. Click on "Stop" in order to stopsending.

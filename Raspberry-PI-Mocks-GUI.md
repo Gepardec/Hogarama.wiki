@@ -13,7 +13,7 @@ mvn clean install
 This will create an Wilfdly Swarm executable jar under Habarama/raspberry-pi-mocks/raspberry-pi-mocks-gui/target/raspberry-pi-mocks-gui-swarm.jar
 
 ## Run
-To start on a local machnine type:
+To start on a local machnine execute
 ```
 java -jar raspberry-pi-mocks-gui-swarm.jar
 ```

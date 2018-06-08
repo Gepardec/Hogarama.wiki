@@ -18,6 +18,7 @@
     * [Raspberry Pi](/Gepardec/Hogarama/wiki/Raspberry)
         * [Setup](/Gepardec/Hogarama/wiki/Habarama-Setup-Guide)
         * [Mocks CLI](/Gepardec/Hogarama/wiki/Raspberry-PI-Mocks-CLI)
+        * [Mocks GUI](/Gepardec/Hogarama/wiki/Raspberry-PI-Mocks-GUI)
     * [Sensors](/Gepardec/Hogarama/wiki/Sensors)
       * [Moisture](/Gepardec/Hogarama/wiki/Moisture)
   * [Presenation Usecases](/Gepardec/Hogarama/wiki/PresentationUsecases)

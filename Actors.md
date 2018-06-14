@@ -1,8 +1,8 @@
 An actor is a component that is responsible for moving and controlling a mechanism or system. This could be used to control a water pump, blinds or maybe some lights.
 
 Supported actors:
-* GPIO
-* Console
+* [GPIO](https://github.com/Gepardec/Hogarama/wiki/GPIO-Actor)
+* [Console](https://github.com/Gepardec/Hogarama/wiki/Console-Actor)
 
 More actors will be supported.
 

@@ -3,9 +3,6 @@ Habarama is that part of the Hogarama Project which is responsible for collectin
 
 In order to set up a personal Habarama to connect to our Hogarama project you will need a raspberry pi connected to the internet. A detailed guide on how to setup your personal raspberry pi to communicate with Hogajama and connect it as part of the Hogarama ecosystem follows. 
 
-This guide is split into two parts: 
-* Installing the required sensors and doing the electromechanical engineering (TBD)
-* Installing an OS, configuring & installing the required software packages, setup up your raspberry to send collected data. 
 
 
 ## Habarama Software Setup Guide
@@ -34,63 +31,85 @@ Following the installation of the Linux Subsystem you will need to install Ansib
 For creating and hosting your ssh keys on github please refer to the following official documentation (https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/). Note: that if you are using Windows 10 using a Linux subsystem make sure to either generate the keypair in the subsystem or - if you are using puttyGen to generate an ssh keypair - make sure that it has the correct format and copy your keys to ~/.ssh in order to have access to them in the subsystem
 
 ### Adapting the configuration files:
-
-1) Adapting the template files to use your own ssh keys
-
-Modify the ssh-Keys found in `$project-repository/Habarama/ansible/playbooks/raspberry/updateAuthorizedKeys.yml`
+1. Adapt the inventory file. 
 
 ```
 ---
-- name: Update authorized keys
- hosts: all
- vars:
-   ansible_user: pi
- tasks:
- - name: Clean authorized keys
-   authorized_key:
-     user: pi
-     state: present
-     key: "{{ item }}"
-     exclusive: True
-   with_items:
-     - https://github.com/thisIsADummy.keys < -- THIS SHOULD POINT TO YOUR GITHUB USER
- - name: Add authorized keys
-   authorized_key:
-     user: pi
-     state: present
-     key: "{{ item }}"
-   with_items:
-     - https://github.com/thisIsADummy.keys < -- THIS SHOULD ALSO POINT TO YOUR GITHUB USER
+  raspberries:
+    hosts:
+      X.X.X.X
+    vars:
+      sensors:
+          - name: "Pflanze"
+            type: "sparkfun"
+            channel: 0
+            pin: 21
+      actors:
+          - name: "Pumpe"
+            type: "GPIO"
+            pin: 4
+      ID_STR: "raspi-ID"
+      ip_address: X.X.X.X
+      SENSOR_LOCATION: "LOCATION"
+
+  all:
+    vars:
+      BROKER_URLS: "[\"broker-amq-mqtt-ssl-57-hogarama.cloud.itandtel.at\"]"
+      client_python_dir: "{{ansible_env.HOME}}/client_python/"
+
+    # Global vars:
+      ansible_ssh_user: pi
+      ansible_ssh_pass: raspberry
+
+    # Network vars:
+      SSID: "SSID"
+      PSK: "Wifi-Password"
+      ip_router: Y.Y.Y.Y
+
+    # SETUP FLAGS
+      update_raspberry: false
+      setup_ssh: false
+      setup_network: false
+
+    # SSH Vars:
+      ssh_keys:
+        - https://github.com/DUMMY.keys
+        - https://github.com/DUMMY_2.keys
+...
 ```
-If you want to give other users access to your RaspberryPi or if you have multiple computers that need to have access to your raspberryPi and have their keys stored as a different github users add them.
 
-2) Adapt the inventory file in order to specify the raspberry pi as target machine for the ansible scripts: 
+The following things NEED to be changed in order for the script to work correctly: 
 
-The following file needs to be changed so it fits your configuration: `$project-repository/Habarama/ansible/hosts/template_hosts/hosts`
+* hosts: your raspberry pi's IP address
+* sensors:
+    + name: the plant's name
+    + type: the sensor type [sparkfun]
+    + channel: raspberry pi's SPI channel (default: 0)
+    + pin: raspberry pi's GPIO pin which the sensor is connected to
+* actors:
+    + name: the name of the actor (i.e. watering pump)
+    + pin: raspberry pi's GPIO pin which the relay is connected to
+* ip_address: your raspberry pi's IP address
+* SENSOR_LOCATION: a description of the plant's location
+* Network vars: The network's SSID, the wifi password and the router's IP address
+* Setup Flags
+    + update_raspberry: choose if the raspberry should be updated during the setup process
+    + setup_ssh: choose if ansible should connect via ssh-key to your raspberry. if false, username and password is used
+    + setup_network: choose if ansible should configure your raspberry's wifi connection
+* SSH Vars:
+   + ssh_keys: the public keys (hosted on github) that should be allowed to access your raspberry
 
-A template which can be used as guidance on how to modify the file can be found under `$project-repository/Habarama/example_hosts/example_raspberry_hosts`
+### Run ansible
 
-3) Adapt the inventory file for your network configuration
+1. run the following command: 
+```
+ansible-playbook main.yml -i inventory.yml
+```
 
-The following file needs to be changed so it fits your configuration: `$project-repository/Habarama/ansible/hosts/network_setup_hosts/hosts`
+2. you are done, your habarama is now successfully integrated in the hogarama environment. Congrats.
 
-A template which can be used as guidance on how to modify the file can be found under `$project-repository/Habarama/example_hosts/example_network_hosts`
 
-4) Adapt the script found in `$project-repository/habara_setup.sh`
 
-The following line needs to be changed so it has the correct IP set for your network configuration: 
-`ansible-playbook -i ../../hosts -e host=192.168.100.139 -e @defaults/main.yml tasks/main.yml`
-
-### Let ansible do its magic
-Now that you have prepared your configuration files all you still need to do is to convert the setup script into an executable file and run it. To do so change into the project root directory and issue the following commands:
-
-1) Making habarama_setup.sh executable
-`chmod a+rx habarama_setup.sh`
-
-2) Run the script:
-`./habarama_setup.sh`
-
-3) Wait
-Now the script will configure your RaspberryPi. After the script is finished you are good to go!
+ 
 
 

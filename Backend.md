@@ -4,6 +4,10 @@ For local development, you need
 * JBoss (tested with Wildfly 11)
 * to be connected to your project on Openshift via commandline-tool (oc)
 
+Deployments:
+* hogajama-rs
+* hogajama-frontend
+
 ## Configurations
 ### Add JBoss-System-Property eg with JBoss-Cli
  `/system-property="mongo.host":add(value="localhost")`

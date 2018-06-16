@@ -9,8 +9,8 @@ For local development, you need
  `/system-property="mongo.host":add(value="localhost")`
 
 ### Set MONGODB_PASSWORD in environment variable
-Linux: Add `export MONGODB_PW=currentMongoDbPassword` to .bash_profile
-Windows: 
+* Linux: Add `export MONGODB_PW=currentMongoDbPassword` to .bash_profile
+* Windows: 
 
 ## Connect to database
 Bash:

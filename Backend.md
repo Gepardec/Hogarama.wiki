@@ -2,7 +2,7 @@
 
 For local development, you need
 * JBoss (tested with Wildfly 11)
-* be connected to your project on Openshift via commandline-tool (oc)
+* to be connected to your project on Openshift via commandline-tool (oc)
 
 ## Configurations
 ### Add JBoss-System-Property eg with JBoss-Cli

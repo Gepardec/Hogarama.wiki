@@ -24,4 +24,6 @@ PowerShell:
 `oc port-forward $MONGODB 27017`
 
 ## Troubleshooting
-* Website "Could not load data. Please try again later." - Check if you are still connected to MongoDB. Sometimes connection is lost.
+Website shows "Could not load data. Please try again later."
+* Check if you are still connected to MongoDB. Sometimes connection is lost.
+* If you just added the environment variables, restart your IDE

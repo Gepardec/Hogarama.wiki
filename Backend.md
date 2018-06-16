@@ -26,4 +26,4 @@ PowerShell:
 ## Troubleshooting
 Website shows "Could not load data. Please try again later."
 * Check if you are still connected to MongoDB. Sometimes connection is lost.
-* If you just added the environment variables, restart your IDE
+* If you just added the environment variables, restart your JBoss, IDE

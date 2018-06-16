@@ -10,7 +10,7 @@ For local development, you need
 
 ### Set MONGODB_PASSWORD in environment variable
 * Linux: Add `export MONGODB_PW=currentMongoDbPassword` to .bash_profile
-* Windows: 
+* Windows: Add MONGODB_PW=currentMongoDbPassword` to environment variables
 
 ## Connect to database
 Bash:

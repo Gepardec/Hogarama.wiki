@@ -18,15 +18,15 @@ Deployments:
 
 ## Connect to database
 Bash:
-
-`MONGODB = $(oc get pods -o=custom-columns=NAME:.metadata.name -l name=mongodb --no-headers=true)`
-`oc port-forward $MONGODB 27017`
-
+```
+MONGODB=$(oc get pods -o=custom-columns=NAME:.metadata.name -l name=mongodb --no-headers=true)
+oc port-forward $MONGODB 27017
+```
 PowerShell:
-
-`$MONGODB = oc get pods -o=custom-columns=NAME:.metadata.name -l name=mongodb --no-headers=true`
-`oc port-forward $MONGODB 27017`
-
+```
+$MONGODB = oc get pods -o=custom-columns=NAME:.metadata.name -l name=mongodb --no-headers=true
+oc port-forward $MONGODB 27017
+```
 ## Troubleshooting
 Website shows "Could not load data. Please try again later."
 * Check if you are still connected to MongoDB. Sometimes connection is lost.

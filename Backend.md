@@ -1,7 +1,9 @@
  # Local development
+If you want to develop Hogajama locally, you can start a local WildFly and connect to MongoDB that is running on Openshift. For this the MongoDB port on OpenShift will be forwarded to localhost. In the following we describe this in detail.
 
+## Prerequisites
 For local development, you need
-* JBoss (tested with Wildfly 11)
+* JBoss (tested with Wildfly 11, EAP 7.0.0)
 * to be connected to your project on Openshift via commandline-tool (oc)
 
 Deployments:
@@ -27,6 +29,9 @@ PowerShell:
 $MONGODB = oc get pods -o=custom-columns=NAME:.metadata.name -l name=mongodb --no-headers=true
 oc port-forward $MONGODB 27017
 ```
+## Connect to JBoss
+Start JBoss (standalone.sh) an connect to http://localhost:8080
+
 ## Troubleshooting
 Website shows "Could not load data. Please try again later."
 * Check if you are still connected to MongoDB. Sometimes connection is lost.

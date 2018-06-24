@@ -34,5 +34,6 @@ Start JBoss (standalone.sh) an connect to http://localhost:8080
 
 ## Troubleshooting
 Website shows "Could not load data. Please try again later."
+* You didn't send data. You can send data with [Raspberry-PI-Mocks-GUI](Raspberry-PI-Mocks-GUI)
 * Check if you are still connected to MongoDB. Sometimes connection is lost.
 * If you just added the environment variables, restart your JBoss, IDE

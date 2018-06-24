@@ -32,6 +32,12 @@ oc port-forward $MONGODB 27017
 ## Connect to JBoss
 Start JBoss (standalone.sh) an connect to http://localhost:8080
 
+## Setup with JBoss Setup Scripts
+If you you use [JBSS](https://github.com/Gepardec/JBSS), you can install JBoss with help of `Hogajama/configuration/local_configuration`
+
+`myjboss configure Hogajama/configuration/local_configuration`
+
+
 ## Troubleshooting
 Website shows "Could not load data. Please try again later."
 * You didn't send data. You can send data with [Raspberry-PI-Mocks-GUI](Raspberry-PI-Mocks-GUI)

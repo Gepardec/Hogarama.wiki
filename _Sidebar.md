@@ -18,6 +18,7 @@
         * [Setup](/Gepardec/Hogarama/wiki/Habarama-Setup-Guide)
         * [Mocks CLI](/Gepardec/Hogarama/wiki/Raspberry-PI-Mocks-CLI)
         * [Mocks GUI](/Gepardec/Hogarama/wiki/Raspberry-PI-Mocks-GUI)
+    * [ESP8266 MicroController](Gepardec/Hogarama/wiki/ESP8266)
     * [Sensors](/Gepardec/Hogarama/wiki/Sensors)
       * [Moisture](/Gepardec/Hogarama/wiki/Moisture)
     * [Actors](/Gepardec/Hogarama/wiki/Actors)

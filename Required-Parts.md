@@ -6,7 +6,7 @@ If you are interested in setting up your own Habarama unit at home, you will nee
 * microSD card
 * Jumper Wire Female to Male 10Pin 20cm
 * Jumper Wire Male to Male 10Pin 10cm
-* Jumper Wire Female to Female 10Pin 10cm
+* Jumper Wire Female to Female 10Pin 20m
 * Breadboard 400 Pins - 8.3 x 5.5 cm
 * Sparkfun Soil Moisture Sensor
 * Strand wire 1 x 0.75 mm² black 5m

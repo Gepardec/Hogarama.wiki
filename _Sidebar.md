@@ -16,6 +16,7 @@
   * [Habarama](/Gepardec/Hogarama/wiki/Habarama)
     * [Raspberry Pi](/Gepardec/Hogarama/wiki/Raspberry)
         * [Setup](/Gepardec/Hogarama/wiki/Habarama-Setup-Guide)
+        * [Required Parts] (/Gepardec/Hogarama/wiki/required-parts)
         * [Mocks CLI](/Gepardec/Hogarama/wiki/Raspberry-PI-Mocks-CLI)
         * [Mocks GUI](/Gepardec/Hogarama/wiki/Raspberry-PI-Mocks-GUI)
     * [ESP8266 MicroController](Gepardec/Hogarama/wiki/ESP8266)

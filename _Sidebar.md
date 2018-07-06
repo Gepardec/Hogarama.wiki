@@ -24,7 +24,7 @@
     * [Actors](/Gepardec/Hogarama/wiki/Actors)
       * [GPIO Actor](/Gepardec/Hogarama/wiki/GPIO-Actor)
       * [Console Actor](/Gepardec/Hogarama/wiki/Console-Actor)
-  * [Presenation Usecases](/Gepardec/Hogarama/wiki/PresentationUsecases)
+  * [Presentation Usecases](/Gepardec/Hogarama/wiki/PresentationUsecases)
   * Developer Guideline
       * [Contributing](Contributing)
       * [Git Commit Message Guideline](/Gepardec/Hogarama/wiki/Git-Commit-Message-Guideline)

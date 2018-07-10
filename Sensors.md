@@ -9,7 +9,7 @@ More sensors will be supported.
 
 ## Single pin input
 
-All you need to connect a sensor with single pin digital or analog output is to define sensor connection in host settings. Host settings are located in: `$project-repository/Habarama/ansible/host_vars`.
+All you need to connect a sensor with single pin digital or analog output is to define sensor connection in host settings. Host settings are located in: `$project-repository/Habarama/ansible/inventory.yml`.
 
 ### Host settings example
 
@@ -35,6 +35,7 @@ All you need to connect a sensor with single pin digital or analog output is to 
     }
   ]
 ```
+Supported syntax format is .yml and .ini
 
 [More about host settings.](Raspberry)
 

@@ -28,6 +28,8 @@ Following the installation of the Linux Subsystem you will need to install Ansib
 
 * generate a rsa keypair and upload them to your github user
 
+(currently only rsa-keypairs that are not protected by a passphrase are supported. If you usually use a passphrase protected key, please generate another one)
+
 For creating and hosting your ssh keys on github please refer to the following official documentation (https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/). Note: that if you are using Windows 10 using a Linux subsystem make sure to either generate the keypair in the subsystem or - if you are using puttyGen to generate an ssh keypair - make sure that it has the correct format and copy your keys to ~/.ssh in order to have access to them in the subsystem
 
 ### Adapting the configuration files:

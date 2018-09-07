@@ -6,6 +6,7 @@
     * [Fluentd](/Gepardec/Hogarama/wiki/Fluentd)
     * [AMQ](/Gepardec/Hogarama/wiki/AMQ)
     * [MongoDB](/Gepardec/Hogarama/wiki/MongoDB)
+    * [Single Sign On](/Gepardec/Hogarama/wiki/Single-Sign-On)
     * [Hogajama](/Gepardec/Hogarama/wiki/Hogajama)
         * [Interfaces](/Gepardec/Hogarama/wiki/Interfaces)
         * [Frontend](/Gepardec/Hogarama/wiki/Frontend)

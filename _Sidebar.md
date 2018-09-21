@@ -10,7 +10,7 @@
     * [Hogajama](/Gepardec/Hogarama/wiki/Hogajama)
         * [Interfaces](/Gepardec/Hogarama/wiki/Interfaces)
         * [Frontend](/Gepardec/Hogarama/wiki/Frontend)
-        * [Backend](/Gepardec/Hogarama/wiki/Backend)
+        * [Backend Development](/Gepardec/Hogarama/wiki/Backend-Development)
     * [Jenkins](Jenkins)
     * [OpenShift Templates](OpenShift-Templates)
         * [Local OpenShift](/Gepardec/Hogarama/wiki/Local-OpenShift)

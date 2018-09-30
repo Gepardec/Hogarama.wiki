@@ -3,7 +3,6 @@
   * [Setup Minishift Development Environment](Setup-Minishift-Development-Environment)
   * [Local OpenShift with oc cluster up](Local-OpenShift-with-oc-cluster-up)
   * [Local JBoss Development](Local-JBoss-Development)
-  * [Deploy](Deploy)
 * [Using Hogarama](Using-Hogarama)
 * [Cloud Components](Cloud-Components)
   * [Fluentd](Fluentd)

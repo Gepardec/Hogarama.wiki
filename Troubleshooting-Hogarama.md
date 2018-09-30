@@ -41,3 +41,31 @@ wateringConfig
 ) }                                                                                                                                                                                               
 { "_id" : ObjectId("5bb0745371a07b000b392396"), "sensorName" : "GruenerGepard", "type" : "sparkfun", "value" : 29, "location" : "Wien", "version" : 1, "time" : ISODate("2018-09-30T06:59:28.846Z"
 ```
+
+## Pump doesn't work
+
+Again there can be several reasons on server- or on client-side. Therefore it is important to limit the possible cause.
+
+### Check for watering requests
+At regular intervals Hogajama checks whether it should activate the pump. See [Using-Hogarama#configure-the-watering-strategy](Using-Hogarama#configure-the-watering-strategy). If the rule triggers a watering request, you should see a little drop in the Hogajama chart (GUI) and a message in the Hogajama Logs:
+```
+20:08:10,001 INFO  [com.gepardec.hogarama.service.schedulers.WateringScheduler] (EJB default - 4) Check for watering
+20:08:10,002 INFO  [com.gepardec.hogarama.service.schedulers.SensorsScheduler] (EJB default - 3) Load the sensorNames from the database
+20:08:10,026 INFO  [com.gepardec.hogarama.service.ActorServiceImpl] (EJB default - 4) sendActorMessage: location: Wien, actorName: Mock Sensor, duration: 5
+20:08:10,059 INFO  [com.gepardec.hogarama.mocks.cli.MqttClient] (EJB default - 4) Publising to ssl://broker-amq-mqtt-ssl-57-hogarama.cloud.itandtel.at:443
+20:08:10,282 INFO  [com.gepardec.hogarama.mocks.cli.MqttClient] (EJB default - 4) Published 1 of 1
+```
+You can also find these in mongodb:
+[Login-to-mongodb](Login-to-mongodb)
+Then read the data:
+```
+> db.watering.find()                                                                                                                                                                              
+{ "_id" : ObjectId("5bb074b620808801b9e850be"), "className" : "com.gepardec.hogarama.domain.watering.WateringData", "time" : ISODate("2018-09-30T07:01:10.046Z"), "name" : "GruenerGepard", "locat
+ion" : "Wien", "duration" : 5 }                                                                                                                                                                   
+{ "_id" : ObjectId("5bb074f220808801b9e850bf"), "className" : "com.gepardec.hogarama.domain.watering.WateringData", "time" : ISODate("2018-09-30T07:02:10.007Z"), "name" : "GruenerGepard", "locat
+ion" : "Wien", "duration" : 5 }                                                                                                                                                                   
+```
+
+### Check the Actor Topic in AMQ Pod
+The watering request will be sent to a Topic with name `actor.location.actorname` of the broker-amq pod.
+Go to the pod, locate and follow the link `Open Java Console`. It will open the Jolokia JMX console. Go e.g. to `Topic->actor/Wien/GruenerGepard` You see values for enqueued and dequeued messages and number of consumers. There should be at least one consumer (Raspi) and the same value for enqueued and dequeued messages (number of watering requests).

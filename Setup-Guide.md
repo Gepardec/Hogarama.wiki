@@ -4,8 +4,15 @@ We often provide scripts for automated installing, but if that doesn't work for 
 
 There are more than one ways to setup a local (development-)environment for Hogarama and some developer prefer one and others another. So you might find more than one description to accomplish the same.
 
-## Server Part
+## OpenShift
 
 To work with the server part of the project, you need OpenShift. To configure it locally, you have the following options:
 * Using [Minishift](https://docs.okd.io/latest/minishift/): See [Setup-Minishift-Development-Environment](Setup-Minishift-Development-Environment)
 * Using [oc cluster up](https://github.com/openshift/origin/blob/master/docs/cluster_up_down.md): See [Local-OpenShift-with-oc-cluster-up](Local-OpenShift-with-oc-cluster-up)
+
+## JBoss Server
+
+To develop for the JBoss (WildFly) part Hogarama, you have the following Options:
+* Do **everything on OpenShift** including the IDE. This is described in [Setup-Minishift-Development-Environment](Setup-Minishift-Development-Environment)
+* Develop with a **local IDE** but deploy the container in OpenShift. This is described at the end of [Local-OpenShift-with-oc-cluster-up](Local-OpenShift-with-oc-cluster-up)
+* Develop and run **JBoss locally** and use port-forwarding to connect to the Mongo-DB in OpenShift. This is decribed in [Local-JBoss-Development](Local-JBoss-Development)

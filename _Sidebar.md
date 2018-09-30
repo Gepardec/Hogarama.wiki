@@ -27,6 +27,7 @@
   * [Actors](Actors)
     * [GPIO Actor](GPIO-Actor)
     * [Console Actor](Console-Actor)
+* [Troubleshooting Hogarama](Troubleshooting-Hogarama)
 * Developer Guideline
   * [Contributing](Contributing)
   * [Git Commit Message Guideline](Git-Commit-Message-Guideline)

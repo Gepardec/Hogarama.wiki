@@ -19,7 +19,8 @@ The project consists of three main parts:
 
 ### Components
 
-As of 14.11.2017 we use the following components:
+As of 30.09.2018 we use the following components plus Keycloak as Single-Sign-On Server:
+
 ![hogaramacomponents](https://user-images.githubusercontent.com/1012746/29689512-c28a01f8-8923-11e7-861e-83cba9031d74.png)
 
 ### Requirements
@@ -28,4 +29,4 @@ Hogarama should fulfill the following requirements:
 1. The application is meant to be scalable. There should be no practical limit in the number of sensors or tenants
 1. The data from the tenants should be separated or analysed together depending on privacy requirements.
 
-Note that as of 14.11.2017 we separate tenants by different OpenShift projects, but we can't analyse these together yet.
+Note that as of 30.09.2018 we separate tenants by different OpenShift projects, but we can't analyse these together yet.

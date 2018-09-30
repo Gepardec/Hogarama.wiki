@@ -1,4 +1,3 @@
- # Local development
 If you want to develop Hogajama locally, you can start a local WildFly and connect to MongoDB that is running on Openshift. For this the MongoDB port on OpenShift will be forwarded to localhost. In the following we describe this in detail.
 
 ## Prerequisites

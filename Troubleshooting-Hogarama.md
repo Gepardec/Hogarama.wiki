@@ -12,7 +12,7 @@ The error says that JBoss didn't find any data in the Mongodb. There can be seve
 The easiest way to check whether the server part is functional is to use the [Raspberry-PI-Mocks-GUI](Raspberry-PI-Mocks-GUI). Just open the Url and run a few values. It sends data to AMQ. If it works the OpenShift part works correctly and its probably a client issue.
 
 ### Test the pump ###
-Send a GET Request to <Actor RS URL>?location=...&actorName=...&duration=...
+Send a GET Request to ```<Actor RS URL>?location=...&actorName=...&duration=...```
 
 ### Check Logs
 First thing is to check the Logs of the pods from the Fluentd, Hogajama and Mongodb. In Fluentd you should see something like this:

@@ -3,6 +3,8 @@ This page describes how to connect a moisture sensor with analog data output. If
 A sketch how to connect moisture sensor with the raspberry:
 ![RasberryPi wireing](https://github.com/Gepardec/Hogarama/blob/master/Habarama/raspberry/Sketch.png?raw=true)
 
+See also e.g. [RasberryPi 3 pin layout](https://image.tubefr.com/upload/b/93/b93af0f8a390fab1753d9d8ffb337ba3.jpg) for information about the pin numbers.
+
 Client configuration:
 ```
 ```

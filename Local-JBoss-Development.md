@@ -3,6 +3,7 @@ If you want to develop Hogajama locally, you can start a local WildFly/JBoss and
 ## Prerequisites
 For local development, you need
 * JBoss (tested with Wildfly 11, EAP 7.0.0)
+* Docker
 * to be connected to your project on Openshift via commandline-tool (oc)
 
 Deployments:

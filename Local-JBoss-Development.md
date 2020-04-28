@@ -71,7 +71,7 @@ Deployments
 ## Deployment
 * After you started all necessary Services and all portforwards were successful, you can now deploy the Projects to your generated JBossEAP Server.
 
-**Attention: In Eclipse you have to start the Server manually from the shell/batch File. Eclipse doesn´t use this start Scripts so the Environmentvariables are not visible.**
+**Attention: In Eclipse you have to start the Server manually from the shell/batch File. Eclipse doesn´t use this Startscripts so the Environmentvariables are not visible.**
 
 
 ## Troubleshooting

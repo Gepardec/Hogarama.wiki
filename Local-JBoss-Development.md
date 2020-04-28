@@ -13,31 +13,65 @@ Deployments
 * hogajama-frontend
 * Hogajama-angular-frontend
 
-## Setup Prerequisites
+## Create JBossEAP Server
+* to create a JBossEAP Server with Hogarama specific Settings run the following shell/batch File:
+  * Linux: _Hogajama/configuration/configure_local_jboss.sh_ (You should be in the Folder where the shell File is located; run with sudo)
+  * Windows: _Hogajama/configuration/configure_local_jboss.cmd_
 
+  **Attention: Before you run the .sh/.cmd File, please reade the next Section "Setup JBossEAP Server Prerequisites"**
 
+## Setup JBossEAP Server Prerequisites
+* place the needed/preferred eap server as a .zip File in your Downloads Folder from your User (standard: "jboss-eap-7.0.0.zip")
+  * (when you want another JBoss version, then you have to edit the .sh/.cmd file)
+* add insecure-registries to Docker
+  * Linux:
+    * create daemon.json File in _etc/docker_
+    * add {"insecure-registries":["172.30.0.0/16"]}
+    * Terminal:
+      ```
+      systemctl daemon-reload
+      systemctl restart docker.service
+      ```
+  * Windows:
+    * Navigate in the Docker Desktop Application to Settings/Daemon
+    * Insecure registries: Add 172.30.0.0/16
+* dos2unix shell scripts (windows only)
+  * open the git bash in _Hogajama/configuration/local_configuration_
+  * type: `dos2unix *.sh`
+* following ports are used during the installation: 5432, 27017, 61616
+  * make sure none of them is in use
+* No local Database (mongo, postgre) should be running
+* helm (if not already installed)
+  * Linux:
+    * `sudo snap install helm --classic`
+  * Windows: 
+    * helm can be installed through chocolatey: https://chocolatey.org/install
+    * after the installation of chocolatey, run following command in the console: `choco install kubernetes-helm`
+* When you are finished with all those Steps, you are know able to run the shell/batch File. A new Folder in the same Directory called _jboss_ should be created.
 
+## After successful Creation of the JBossEAP Server
+* change owner of the jboss Folder and all Files, Folders in it (Linux only):
+  * `sudo chown -R $(whoami)`
+* Check whether the _standalone.xml_ contains the hogajama Datasource. If not something went wrong during the creation.
+* If everything looks good, you can add this new JBossEAP Server to your preferred IDE.
 
+## Start all required Services for the local Development:
+* navigate to _Templates/local_openshift_
+  * run `startAll.sh -h`
+    * Linux: run in Terminal
+    * Windows: run in git bash
+* Now you see a few options to start certain Services. The minimum to run Hogarama is -cap.
+* Your local openshift cluster with amq and postgre should be running now.
 
+## Portforward
+* Portforward postgre: `oc port-forward postgresql-postgresql-0 5432`
+* Portforward AMQ: 
+* Portforward MongoDB:
 
-------------------------------------------------
-Bash:
-```
-MONGODB=$(oc get pods -o=custom-columns=NAME:.metadata.name -l name=mongodb --no-headers=true)
-oc port-forward $MONGODB 27017
-```
-PowerShell:
-```
-$MONGODB = oc get pods -o=custom-columns=NAME:.metadata.name -l name=mongodb --no-headers=true
-oc port-forward $MONGODB 27017
-```
-## Connect to JBoss
-Start JBoss (standalone.sh) an connect to http://localhost:8080
+## Deployment
+* After you started all necessary Services and all portforwards were successful, you can now deploy the Projects to your generated JBossEAP Server.
 
-## Setup with JBoss Setup Scripts
-If you you use [JBSS](https://github.com/Gepardec/JBSS), you can install JBoss with help of `Hogajama/configuration/local_configuration`
-
-`myjboss configure Hogajama/configuration/local_configuration`
+**Attention: In Eclipse you have to start the Server manually from the shell/batch File. Eclipse doesn´t use this start Scripts so the Environmentvariables are not visible.**
 
 
 ## Troubleshooting

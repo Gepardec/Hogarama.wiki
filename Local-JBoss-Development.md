@@ -3,20 +3,16 @@ If you want to develop Hogajama locally, you can start a local WildFly/JBoss and
 ## Prerequisites
 For local development, you need
 * JBoss (tested with Wildfly 11, EAP 7.0.0)
-* Docker
+* Docker (tested with Version 2.1.0.5)
 * to be connected to your project on Openshift via commandline-tool (oc)
+* helm (package manager for kubernetes)
+* chocolatey (windows only)
+* git-bash (windows only)
 
 Deployments:
 * hogajama-rs
 * hogajama-frontend
-
-## Configurations
-### Add JBoss-System-Property eg with JBoss-Cli
- `/system-property="mongo.host":add(value="localhost")`
-
-### Set MONGODB_PASSWORD in environment variable
-* Linux: Add `export MONGODB_PW=currentMongoDbPassword` to .bash_profile
-* Windows: Add MONGODB_PW=currentMongoDbPassword` to environment variables
+* Hogajama-angular-frontend
 
 ## Connect to database
 Bash:

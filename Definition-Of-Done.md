@@ -26,7 +26,7 @@
 | :white_check_mark: | New Unit Tests are written      |
 | :white_check_mark: | Feature is tested against acceptance criteria      |
 | :white_check_mark: | Deployed to Demo System      |
-| :white_check_mark: | Feature is set to active on Production System      |
+| :white_check_mark: | Feature is set to active on Demo System      |
 | :white_check_mark: | Acceptance criteria is met      |
 | :white_check_mark: | Documentation is updated      |
 | :white_check_mark: | Approved by PO      |

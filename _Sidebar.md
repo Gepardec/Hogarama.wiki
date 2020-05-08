@@ -1,5 +1,5 @@
 * [Home](./)
-* [Organizational] (Organizational)
+* [Organizational](Organizational)
 * [Setup Guide](Setup-Guide)
   * [Setup Minishift Development Environment](Setup-Minishift-Development-Environment)
   * [Local OpenShift with oc cluster up](Local-OpenShift-with-oc-cluster-up)

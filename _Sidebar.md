@@ -1,6 +1,7 @@
 * [Home](./)
 * [Organizational](Organizational)
   * [Definition of Done](Definition-Of-Done)
+  * [Definition of Ready](Definition-Of-Ready)
 * [Setup Guide](Setup-Guide)
   * [Setup Minishift Development Environment](Setup-Minishift-Development-Environment)
   * [Local OpenShift with oc cluster up](Local-OpenShift-with-oc-cluster-up)

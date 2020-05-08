@@ -1,8 +1,6 @@
 # Definition of Done
 > Definition of Done (DoD) is the collection of deliverables like writing codes, coding comments, testing of units, integration testing, design documents, release notes etc that add verifiable and demonstrable values to project development. DoD helps the Scrum team to identify all the valuable deliverables needed to complete the Agile project successfully on the time.
 [Definition Of Done Use In Agile Project, Source,April 2020](https://www.knowledgehut.com/blog/agile/definition-of-done-use-in-agile-project)
-
-[DoD on Google Drive](https://docs.google.com/document/d/1uzGSKSk2MjavvnbaG7JjdJ02UvejSeU4DuMIJblbrCk)
 ***
 
 ## General (User Stories, Issues)
@@ -45,3 +43,4 @@
 | :white_check_mark: | PO reviewed all User Stories in a sprint on the Demo System      |
 | :white_check_mark: | Sprint marked as completed by the PO      |
 
+* [DoD on Google Drive](https://docs.google.com/document/d/1uzGSKSk2MjavvnbaG7JjdJ02UvejSeU4DuMIJblbrCk)

@@ -68,6 +68,10 @@ Deployments
 * Portforward AMQ: 
 * Portforward MongoDB:
 
+## Environment Variables (Eclipse only, because Eclipse doesn´t use the own created standalone.bat for the jboss start)
+* Jboss - Admin Console (Enter) - Open Launch Configuration - Environment - Add...
+* Name: POSTGRESQL_HOST Value: localhost
+
 ## Deployment
 * After you started all necessary Services and all portforwards were successful, you can now deploy the Projects to your generated JBossEAP Server.
 

@@ -75,9 +75,6 @@ Deployments
 ## Deployment
 * After you started all necessary Services and all portforwards were successful, you can now deploy the Projects to your generated JBossEAP Server.
 
-**Attention: In Eclipse you have to start the Server manually from the shell/batch File. Eclipse doesn´t use this Startscripts so the Environmentvariables are not visible.**
-
-
 ## Troubleshooting
 Website shows "Could not load data. Please try again later."
 * You didn't send data. You can send data with [Raspberry-PI-Mocks-GUI](Raspberry-PI-Mocks-GUI)

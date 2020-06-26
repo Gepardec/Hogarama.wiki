@@ -15,7 +15,7 @@ Deployments
 
 ## Create JBossEAP Server
 * to create a JBossEAP Server with Hogarama specific Settings run the following shell/batch File:
-  * Linux: _Hogajama/configuration/configure_local_jboss.sh_ (You should be in the Folder where the shell File is located; run with sudo)
+  * Linux: _Hogajama/configuration/configure_local_jboss.sh_ (You should be in the Folder where the shell File is located; maybe run with sudo, but consider JBOSS_RELASE path)
   * Windows: _Hogajama/configuration/configure_local_jboss.cmd_
 
   **Attention: Before you run the .sh/.cmd File, please reade the next Section "Setup JBossEAP Server Prerequisites"**

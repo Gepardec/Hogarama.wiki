@@ -2,7 +2,7 @@ This page describes how to use Hogarama to care for your plants.
 
 ## Configure the watering strategy
 
-Watering the plans uses the following algorithm:
+Whenever a sensor value is sent to the server, the watering component uses the following algorithm:
 1. Compute the average sensor value for a sensor with name `sensorName` during the last `measureInterval` minutes
 1. If the result is lower than `lowWater`, activate the actor (pump) with name `actorName` for `waterDuration` seconds.
 

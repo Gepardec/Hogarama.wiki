@@ -65,8 +65,8 @@ Deployments
 
 ## Portforward
 * Portforward postgre: `oc port-forward postgresql-postgresql-0 5432`
-* Portforward AMQ: `oc port-forward $AMQ-POD-NAME 61616 &`
-* Portforward MongoDB: `oc port-forward  $MONGODB-POD-NAME 27017 &`
+* Portforward AMQ: `oc port-forward $AMQ-POD-NAME 61616 `
+* Portforward MongoDB: `oc port-forward  $MONGODB-POD-NAME 27017 `
 
 ## Environment Variables (Eclipse only, because Eclipse doesn´t use the own created standalone.bat for the jboss start)
 * Jboss - Admin Console (Enter) - Open Launch Configuration - Environment - Add...

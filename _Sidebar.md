@@ -6,6 +6,7 @@
   * [Setup Minishift Development Environment](Setup-Minishift-Development-Environment)
   * [Local OpenShift with oc cluster up](Local-OpenShift-with-oc-cluster-up)
   * [Local JBoss Development](Local-JBoss-Development)
+  * [CodeReady Workspaces](CodeReady-Workspaces)
 * [Using Hogarama](Using-Hogarama)
 * [Cloud Components](Cloud-Components)
   * [Fluentd](Fluentd)
@@ -33,4 +34,3 @@
 * Developer Guideline
   * [Contributing](Contributing)
   * [Git Commit Message Guideline](Git-Commit-Message-Guideline)
-  

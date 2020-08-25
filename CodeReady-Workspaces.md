@@ -1,0 +1,73 @@
+# Setup with CodeReady Workspaces
+From now on lets call CodeReady Workspaces CRW.
+
+## Development in CRW
+
+
+## CRW Installation and Administration
+CRW is installed using an operator. We followed the [official documentation from Red Hat](https://access.redhat.com/documentation/en-us/red_hat_codeready_workspaces/2.3/html/installation_guide/installing_codeready_workspaces_on_openshift_container_platform#installing-codeready-workspaces-using-the-codeready-workspaces-operator-in-openshift-4-web-console_crw).  
+For further configuration we used [Chapter 5. Advanced configuration options for the codeready workspaces component](https://access.redhat.com/documentation/en-us/red_hat_codeready_workspaces/2.3/html/installation_guide/advanced-configuration-options-for-the-codeready-workspaces-server-component_crw).
+
+You can find the current configuration from our CRW instance in our [Hogarama Git Repository](https://raw.githubusercontent.com/Gepardec/Hogarama/codereadyws/codereadyworkspace/che-cluster.yaml).  
+Because of the operator it is very easy to modify the CRW instance.  
+Below find the parameters which we edited and why they were edited.
+
+###### CHE_INFRA_KUBERNETES_WORKSPACE__SA__CLUSTER__ROLES: edit
+CRW starts your workspace in a single pod with several containers in it. The default serviceaccount associated with the pod is che-workspace.  
+Because we have a container where we use helm to install some components, the serviceaccount che-workspace needs the permissions to do that.  
+With that parameter you can add roles to the serviceaccount. In our case the available clusterrole `edit`.
+
+###### CHE_WORKSPACE_SIDECAR_IMAGE__PULL__POLICY: IfNotPresent
+The containers in the workspace pod have imagePullPolicy defined as always, which is the default.  
+Because it is not necessary to always download the images, when a workspace is starting, we defined `IfNotPresent`.
+
+###### pluginRegistryImage: 'gepardec/che-plugin-registry:1.0.4'
+There was no way to execute java unit tests directly within the IDE.  
+The VS Code Extension [vscode-java-test](https://github.com/microsoft/vscode-java-test) adds that functionality but is missing in CRW 2.3.  
+We simply extended the plugin registry image, pushed it docker hub and reference it with the parameter `pluginRegistryImage`.
+
+**Dockerfile**
+```
+FROM registry.redhat.io/codeready-workspaces/pluginregistry-rhel8@sha256:e2f865550b46ead535c4b6cd8204889957e3bbc73300ad8af4e4e6a570249477
+ADD https://github.com/microsoft/vscode-java-test/releases/download/0.22.3/vscjava.vscode-java-test-0.22.3.vsix /var/www/html/v3/resources/chepardec/
+ADD meta.yaml /var/www/html/v3/plugins/redhat/java8/latest/meta.yaml
+```
+ 
+**meta.yaml**
+```
+apiVersion: v2
+publisher: redhat
+name: java8
+version: latest
+type: VS Code extension
+displayName: Language Support for Java 8
+title: Language Support for Java(TM) by Red Hat
+description: Java Linting, Intellisense, formatting, refactoring, Maven/Gradle support
+  and more...
+icon: https://raw.githubusercontent.com/redhat-developer/codeready-workspaces/master/dependencies/che-plugin-registry/resources/images/default.svg?sanitize=true
+repository: https://github.com/redhat-developer/vscode-java
+category: Language
+firstPublicationDate: '2020-07-22'
+spec:
+  containers:
+    - image: "registry.redhat.io/codeready-workspaces/plugin-java8-rhel8@sha256:b6e36406e7f8ff86f462f370f55143446ceb0c555b86b13593436f5e71b7cab1" # tag: registry.redhat.io/codeready-workspaces/plugin-java8-rhel8:2.3
+      name: vscode-java
+      memoryLimit: 1500Mi
+      args:
+        - sh
+        - -c
+        - ${PLUGIN_REMOTE_ENDPOINT_EXECUTABLE}
+      volumes:
+        - mountPath: /home/theia/.m2
+          name: m2
+  extensions:
+    - relative:extension/resources/download.jboss.org/jbosstools/vscode/3rdparty/vscode-java-debug/vscode-java-debug-0.26.0.vsix
+    - relative:extension/resources/download.jboss.org/jbosstools/static/jdt.ls/stable/java-0.63.0-2222.vsix
+    - relative:extension/resources/chepardec/vscjava.vscode-java-test-0.22.3.vsix
+latestUpdateDate: "2020-08-12"
+```
+###### allowUserDefinedWorkspaceNamespaces: true
+If you want to run your workspace in an existing openshift project you need to set this paramater to `true`
+
+###### workspaceNamespaceDefault: chepardec-\<workspaceid>
+If you do not define a namespace, a new openshift project is created in the format `chepardec-<workspaceid>`  

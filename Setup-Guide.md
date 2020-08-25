@@ -4,6 +4,11 @@ We often provide scripts for automated installing, but if that doesn't work for 
 
 There are more than one ways to setup a local (development-)environment for Hogarama and some developer prefer one and others another. So you might find more than one description to accomplish the same.
 
+## CodeReady Workspaces
+First you need access to our [Openshift4 Cluster](https://console-openshift-console.apps.p.aws.ocp.gepardec.com/).  
+All you need for this setup is a browser to develop Hogarama.  
+Follow the instructions in [CodeReady Workspaces](CodeReady-Workspaces).
+
 ## OpenShift
 
 To work with the server part of the project, you need OpenShift. To configure it locally, you have the following options:

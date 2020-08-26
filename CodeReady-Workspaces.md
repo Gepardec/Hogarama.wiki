@@ -34,6 +34,39 @@ Java autobuild is interfering with the maven build. To disable it open the prefe
 
 You can trigger a build with the shortcut `shift + alt + b` (the language support for java must be activated for the shortcut to work).
 
+### Develop Hogajama
+
+Now you should be able to contribute code and see the following view.
+
+![Workspace view](images/CodeReady-Workspaces/workspace_view.png)
+
+On the right side in the view `My Workspace` predefined commands are available
+
+#### maven: clean install
+Builds the Hogajama project
+
+#### kube-tools: Install/Uninstall ActiveMQ, MongoDB and Postgres
+Install or uninstall the components with helm into the same openshift project.  
+Important: They keep running after the workspace stops.
+
+#### jbss-setup: Configure Hogajama JBoss
+Configures a JBoss with the scripts located in `Hogarama/Hogajama/configuration/local_configuration` and environment variables from `Hogarama/codereadyworkspace/hogarama_dev.env`  
+This command keeps running and shows the jboss logs.  
+
+#### jbss-setup: Deploy all Hogarama
+Deploys all war files with `jbss deploy`.
+
+#### jbss-setup: Restart Hogajama JBoss
+If you change something in `Hogarama/codereadyworkspace/hogarama_dev.env` or continue working use this command to start or restart the JBoss.  
+Like `Configure Hogajama JBoss` this command keeps running and shows the JBoss logs.
+
+#### jbss-setup: hogajama / hogajama-admin
+Opens the application in your browser.
+
+#### postgres: Connect to Hogajama DB
+Opens a terminal and connects with psql to the postgres host/user/password defined in `Hogarama/codereadyworkspace/hogarama_dev.env`  
+For example show the tables with `\d`
+
 ## CRW Installation and Administration
 CRW is installed using an operator. We followed the [official documentation from Red Hat](https://access.redhat.com/documentation/en-us/red_hat_codeready_workspaces/2.3/html/installation_guide/installing_codeready_workspaces_on_openshift_container_platform#installing-codeready-workspaces-using-the-codeready-workspaces-operator-in-openshift-4-web-console_crw).  
 For further configuration we used [Chapter 5. Advanced configuration options for the CodeReady Workspaces component](https://access.redhat.com/documentation/en-us/red_hat_codeready_workspaces/2.3/html/installation_guide/advanced-configuration-options-for-the-codeready-workspaces-server-component_crw).

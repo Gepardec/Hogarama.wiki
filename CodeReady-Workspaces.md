@@ -5,7 +5,7 @@ From now on lets call CodeReady Workspaces CRW.
 You can create a workspace with [one click](https://codeready-codereadyworkspaces.apps.p.aws.ocp.gepardec.com/f?url=https://github.com/Gepardec/Hogarama/tree/codereadyws)  
 Each use can have multiple workspaces but only one running.  
 
-### First Time additional steps
+### First time additional steps
 If it is the first time you create a workspace, additional steps are necessary.
 
 #### Trust self-signed certificates
@@ -18,6 +18,13 @@ That's because the location in the devfile is defined as `git@github.com:Geparde
 Press F1 and type `SSH: generate key pair` view the public key and add it your github account.  
 Restart the workspace: Open the navigation bar (top left corner) -> Workspaces -> click on the workspace -> Stop button (top right corner) -> Open button -> wait.  
 Now the repository should be cloned.
+
+#### Disable Java Autobuild
+Java autobuild is interfering with the maven build. To disable it open the preferences (shortcut `ctrl+,`) and search for java.
+
+![Preferences Java Autobuild](images/CodeReady-Workspaces/java_autobuild.png)
+
+You can trigger a build with the shortcut `shift + alt + b` (the language support for java must be activated for the shortcut to work).
 
 ## CRW Installation and Administration
 CRW is installed using an operator. We followed the [official documentation from Red Hat](https://access.redhat.com/documentation/en-us/red_hat_codeready_workspaces/2.3/html/installation_guide/installing_codeready_workspaces_on_openshift_container_platform#installing-codeready-workspaces-using-the-codeready-workspaces-operator-in-openshift-4-web-console_crw).  

@@ -15,7 +15,7 @@ Please follow the instructions provided [here](CodeReady-Workspaces-self-signed-
 
 ## CRW Installation and Administration
 CRW is installed using an operator. We followed the [official documentation from Red Hat](https://access.redhat.com/documentation/en-us/red_hat_codeready_workspaces/2.3/html/installation_guide/installing_codeready_workspaces_on_openshift_container_platform#installing-codeready-workspaces-using-the-codeready-workspaces-operator-in-openshift-4-web-console_crw).  
-For further configuration we used [Chapter 5. Advanced configuration options for the codeready workspaces component](https://access.redhat.com/documentation/en-us/red_hat_codeready_workspaces/2.3/html/installation_guide/advanced-configuration-options-for-the-codeready-workspaces-server-component_crw).
+For further configuration we used [Chapter 5. Advanced configuration options for the CodeReady Workspaces component](https://access.redhat.com/documentation/en-us/red_hat_codeready_workspaces/2.3/html/installation_guide/advanced-configuration-options-for-the-codeready-workspaces-server-component_crw).
 
 You can find the current configuration from our CRW instance in our [Hogarama Git Repository](https://raw.githubusercontent.com/Gepardec/Hogarama/codereadyws/codereadyworkspace/che-cluster.yaml).  
 Because of the operator it is very easy to modify the CRW instance.  
@@ -76,7 +76,7 @@ spec:
 latestUpdateDate: "2020-08-12"
 ```
 ###### allowUserDefinedWorkspaceNamespaces: true
-If you want to run your workspace in an existing openshift project you need to set this paramater to `true`
+If you want to run your workspace in an existing openshift project you need to set this parameter to `true`
 
 ###### workspaceNamespaceDefault: chepardec-\<workspaceid>
-If you do not define a namespace, a new openshift project is created in the format `chepardec-<workspaceid>`  
+If you do not define a namespace, the format of the new openshift project name is `chepardec-<workspaceid>`.  

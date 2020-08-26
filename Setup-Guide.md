@@ -18,9 +18,9 @@ To work with the server part of the project, you need OpenShift. To configure it
 ## JBoss Server
 
 To develop for the JBoss (WildFly) part Hogarama, you have the following Options:
-* Do **everything on OpenShift** including the IDE. This is described in [Setup-Minishift-Development-Environment](Setup-Minishift-Development-Environment)
-* Develop with a **local IDE** but deploy the container in OpenShift. This is described at the end of [Local-OpenShift-with-oc-cluster-up](Local-OpenShift-with-oc-cluster-up)
-* Develop and run **JBoss locally** and use port-forwarding to connect to the Mongo-DB in OpenShift. This is decribed in [Local-JBoss-Development](Local-JBoss-Development)
+* Do **everything on OpenShift** including the IDE. This is described in [Setup-Minishift-Development-Environment](Setup-Minishift-Development-Environment).
+* Develop with a **local IDE** but deploy the container in OpenShift. This is described at the end of [Local-OpenShift-with-oc-cluster-up](Local-OpenShift-with-oc-cluster-up).
+* Develop and run **JBoss locally** and use port-forwarding to connect to the Mongo-DB in OpenShift. This is decribed in [Local-JBoss-Development](Local-JBoss-Development).
 
 ## Raspberry Pi
 

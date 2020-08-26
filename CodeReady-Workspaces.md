@@ -67,6 +67,12 @@ Opens the application in your browser.
 Opens a terminal and connects with psql to the postgres host/user/password defined in `Hogarama/codereadyworkspace/hogarama_dev.env`  
 For example show the tables with `\d`
 
+### Executing Tests
+You can execute tests from within the test class (1) or use the plugin view on the left side.  
+Display a test report page by opening it over the bottom toolbar (2).
+
+![Java Test](images/CodeReady-Workspaces/java_test.png) 
+
 ## CRW Installation and Administration
 CRW is installed using an operator. We followed the [official documentation from Red Hat](https://access.redhat.com/documentation/en-us/red_hat_codeready_workspaces/2.3/html/installation_guide/installing_codeready_workspaces_on_openshift_container_platform#installing-codeready-workspaces-using-the-codeready-workspaces-operator-in-openshift-4-web-console_crw).  
 For further configuration we used [Chapter 5. Advanced configuration options for the CodeReady Workspaces component](https://access.redhat.com/documentation/en-us/red_hat_codeready_workspaces/2.3/html/installation_guide/advanced-configuration-options-for-the-codeready-workspaces-server-component_crw).

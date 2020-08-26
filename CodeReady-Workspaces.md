@@ -12,6 +12,12 @@ If it is the first time you create a workspace, additional steps are necessary.
 Because we use self-signed certificates you need to trust them.  
 Please follow the instructions provided [here](CodeReady-Workspaces-self-signed-certificates.md).
 
+#### Generate SSH Keypair for Github
+The first time you will get an error that the repository for hogarama cannot be cloned.  
+That's because the location in the devfile is defined as `git@github.com:Gepardec/Hogarama.git`.  
+Press F1 and type `SSH: generate key pair` view the public key and add it your github account.  
+Restart the workspace: Open the navigation bar (top left corner) -> Workspaces -> click on the workspace -> Stop button (top right corner) -> Open button -> wait.  
+Now the repository should be cloned.
 
 ## CRW Installation and Administration
 CRW is installed using an operator. We followed the [official documentation from Red Hat](https://access.redhat.com/documentation/en-us/red_hat_codeready_workspaces/2.3/html/installation_guide/installing_codeready_workspaces_on_openshift_container_platform#installing-codeready-workspaces-using-the-codeready-workspaces-operator-in-openshift-4-web-console_crw).  

@@ -79,6 +79,14 @@ For example you can connect the debugger with the JBoss or execute a main class.
 
 ![Launch Configuration](images/CodeReady-Workspaces/launch_configuration.png)
 
+## Extend the workspace
+
+The [devfile](https://github.com/Gepardec/Hogarama/blob/codereadyws/devfile.yaml) describes our workspace and can easily be extended.  
+Use the official [documentation](https://access.redhat.com/documentation/en-us/red_hat_codeready_workspaces/2.3/html/end-user_guide/developer-workspaces_crw#making-a-workspace-portable-using-a-devfile_crw) for more information.
+As an example our devfile can be used or have a look at the provided stacks.
+
+![Stack](images/CodeReady-Workspaces/stacks.png)
+
 ## CRW Installation and Administration
 CRW is installed using an operator. We followed the [official documentation from Red Hat](https://access.redhat.com/documentation/en-us/red_hat_codeready_workspaces/2.3/html/installation_guide/installing_codeready_workspaces_on_openshift_container_platform#installing-codeready-workspaces-using-the-codeready-workspaces-operator-in-openshift-4-web-console_crw).  
 For further configuration we used [Chapter 5. Advanced configuration options for the CodeReady Workspaces component](https://access.redhat.com/documentation/en-us/red_hat_codeready_workspaces/2.3/html/installation_guide/advanced-configuration-options-for-the-codeready-workspaces-server-component_crw).

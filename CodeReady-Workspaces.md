@@ -2,6 +2,15 @@
 From now on lets call CodeReady Workspaces CRW.
 
 ## Development in CRW
+You can create a workspace with [one click](https://codeready-codereadyworkspaces.apps.p.aws.ocp.gepardec.com/f?url=https://github.com/Gepardec/Hogarama/tree/codereadyws)  
+Each use can have multiple workspaces but only one running.  
+
+### First Time additional steps
+If it is the first time you create a workspace, additional steps are necessary.
+
+#### Trust self-signed certificates
+Because we use self-signed certificates you need to trust them.  
+Please follow the instructions provided [here](CodeReady-Workspaces-self-signed-certificates.md).
 
 
 ## CRW Installation and Administration

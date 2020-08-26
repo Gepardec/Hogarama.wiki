@@ -19,6 +19,14 @@ Press F1 and type `SSH: generate key pair` view the public key and add it your g
 Restart the workspace: Open the navigation bar (top left corner) -> Workspaces -> click on the workspace -> Stop button (top right corner) -> Open button -> wait.  
 Now the repository should be cloned.
 
+#### Activate Java Language Support
+The java language support is not active by default. It activates when you open a java file.  
+At the bottom you should see it gets activated. 
+
+![Java Language Support](images/CodeReady-Workspaces/language_support.png)
+
+This has to be done after every start of the workspace.
+
 #### Disable Java Autobuild
 Java autobuild is interfering with the maven build. To disable it open the preferences (shortcut `ctrl+,`) and search for java.
 

@@ -1,16 +1,22 @@
 # Setup with CodeReady Workspaces
 From now on lets call CodeReady Workspaces CRW.
 
+## Overview
+
+![Hogarama Setup in CRW](images/CodeReady-Workspaces/crw_hogarama.png)
+
+All componentes, except Keycloak, run in one project/namespace for the user. The utility components for Hogarama (AMQ, Mongo, Postgres) run in their own pods. The CRW also has one pod. The CRW components run in containers within that pod. JBoss will be started within a JBSS container within the CRW pod. Further tools like maven also have their own container. Project sources are mounted under /projects into these containers.
+
 ## Development in CRW
 You can create a workspace with [one click](https://codeready-codereadyworkspaces.apps.p.aws.ocp.gepardec.com/f?url=https://github.com/Gepardec/Hogarama/tree/codereadyws)  
-Each use can have multiple workspaces but only one running.  
+Each user can have multiple workspaces but only one running.  
 
 ### First time additional steps
 If it is the first time you create a workspace, additional steps are necessary.
 
 #### Trust self-signed certificates
 Because we use self-signed certificates you need to trust them.  
-Please follow the instructions provided [here](CodeReady-Workspaces-self-signed-certificates.md).
+Please follow the instructions provided in [CodeReady-Workspaces-self-signed-certificates](CodeReady-Workspaces-self-signed-certificates.md).
 
 #### Generate SSH Keypair for Github
 The first time you will get an error that the repository for hogarama cannot be cloned.  

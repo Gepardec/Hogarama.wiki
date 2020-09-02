@@ -16,7 +16,7 @@ If it is the first time you create a workspace, additional steps are necessary.
 
 #### Trust self-signed certificates
 Because we use self-signed certificates you need to trust them.  
-Please follow the instructions provided in [CodeReady-Workspaces-self-signed-certificates](CodeReady-Workspaces-self-signed-certificates.md).
+Please follow the instructions provided in [CodeReady-Workspaces-self-signed-certificates](CodeReady-Workspaces-self-signed-certificates).
 
 #### Generate SSH Keypair for Github
 The first time you will get an error that the repository for hogarama cannot be cloned.  

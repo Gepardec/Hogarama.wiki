@@ -1,4 +1,7 @@
 # Setup with CodeReady Workspaces
+
+[CodeReady Workspaces](https://developers.redhat.com/products/codeready-workspaces/overview) is a browser based development environment in OpenShift. This page describes how to use CodeReady Workspaces for developing Hogarama.
+
 From now on lets call CodeReady Workspaces CRW.
 
 ## Overview

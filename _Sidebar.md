@@ -19,6 +19,7 @@
     * [Frontend](Frontend)
   * [Jenkins](Jenkins)
   * [OpenShift Templates](OpenShift-Templates)
+  * [Kafka](Kafka)
 * [Habarama](Habarama)
   * [Raspberry Pi](Raspberry)
       * [Setup](Habarama-Setup-Guide)

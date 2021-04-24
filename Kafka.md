@@ -11,3 +11,15 @@ oc extract secret/gepardec-kafka-cluster-cluster-ca-cert --keys=ca.crt --to=- > 
 keytool -import -trustcacerts -alias root -file ca.crt -keystore truststore.jks -storepass password -noprompt
 kafka-console-consumer --bootstrap-server https://gepardec-kafka-cluster-kafka-bootstrap-kafka.apps.p.aws.ocp.gepardec.com:443 --topic habarama --consumer-property security.protocol=SSL --consumer-property ssl.truststore.password=password --consumer-property ssl.truststore.location=./truststore.jks --from-beginning
 ```
+For `kafka-topic` you can create a file `conf`:
+```
+cat > conf <<EOF
+security.protocol=SSL
+ssl.truststore.password=password
+ssl.truststore.location=./kafka-truststore.jks
+EOF
+```
+and use this e.g with
+```
+kafka-topics --bootstrap-server https://gepardec-kafka-cluster-kafka-bootstrap-kafka.apps.p.aws.ocp.gepardec.com:443  --command-config conf  --list
+```

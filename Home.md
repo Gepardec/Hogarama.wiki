@@ -9,7 +9,7 @@ One part runs in the [Cloud](/Gepardec/Hogarama/wiki/Cloud), the other is instal
 
 ## Demo
 
-DEMO URL: https://tinyurl.com/hogarama-dev
+DEMO URL: https://tinyurl.com/hogarama-dev2
 
 ## Architecture
 

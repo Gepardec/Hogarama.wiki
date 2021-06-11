@@ -23,3 +23,31 @@ and use this e.g with
 ```
 kafka-topics --bootstrap-server https://gepardec-kafka-cluster-kafka-bootstrap-kafka.apps.p.aws.ocp.gepardec.com:443  --command-config conf  --list
 ```
+
+# Local Testing (Linux, MAC)
+
+Start local Postgres DB:
+```
+docker run -d --rm -p 5432:5432 -e POSTGRES_DB=management -e POSTGRES_USER=hogajama -e POSTGRES_PASSWORD=changepassword postgres
+```
+Start Kafka depending on your local setup:
+```
+zookeeper-server-start config/zookeeper.properties &
+sleep 10
+kafka-server-start config/server.properties &
+```
+
+Clone JBoss Setup Scripts and setup JBSS environment (adapt):
+```
+git clone git@github.com:Gepardec/JBSS.git
+./JBSS/bin/setup.sh -i hogajama -r wildfly-23.0.1.Final
+echo export `pwd`/Hogarama/codereadyworkspace/hogarama_local.env >> ~/.hogajamarc
+```
+
+Configure your local Wildfly
+```
+cd  Hogarama/Hogajama/configuration/local_configuration/
+hogajama configure .
+```
+
+Use `hogajama help` to find out more

@@ -26,9 +26,10 @@ kafka-topics --bootstrap-server https://gepardec-kafka-cluster-kafka-bootstrap-k
 
 # Local Testing (Linux, MAC)
 
-Start local Postgres DB:
+Start local Postgres DB and MongoDB:
 ```
 docker run -d --rm -p 5432:5432 -e POSTGRES_DB=management -e POSTGRES_USER=hogajama -e POSTGRES_PASSWORD=changepassword postgres
+docker run -d  --name my-mongo -p 27017:27017  -e MONGODB_USERNAME=hogajama -e MONGODB_PASSWORD=changepassword -e MONGODB_DATABASE=hogajamadb bitnami/mongodb:latest
 ```
 Start Kafka depending on your local setup:
 ```
@@ -51,3 +52,5 @@ hogajama configure .
 ```
 
 Use `hogajama help` to find out more
+
+You may stop the unused MDB to prevent warnings in jboss-cli: `/deployment=hogajama-rs-0.0.1-SNAPSHOT.war/subsystem=ejb3/message-driven-bean=WateringMDB:stop-delivery`

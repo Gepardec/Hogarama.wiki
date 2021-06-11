@@ -54,3 +54,8 @@ hogajama configure .
 Use `hogajama help` to find out more
 
 You may stop the unused MDB to prevent warnings in jboss-cli: `/deployment=hogajama-rs-0.0.1-SNAPSHOT.war/subsystem=ejb3/message-driven-bean=WateringMDB:stop-delivery`
+
+## Run Test-Script
+```
+Hogarama/Hogajama/raspberry-pi-mocks/raspberry-pi-mocks-cli/mock-cli-kafka.sh
+```

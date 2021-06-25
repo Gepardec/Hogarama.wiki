@@ -1,4 +1,4 @@
-# Running a Local Kafka with Docker
+# Running a minimal local Kafka with Docker
 
 Note: This setup is following this guide: [Guide to Setting Up Apache Kafka Using Docker | Baeldung][1]
 
@@ -34,6 +34,11 @@ services:
       KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
       KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
 ```
+### Docker Image versions
+For the Zookeeper and Kafka we use the image tags `6.0.3` due we use Kafka in version `2.6` and this tag of the Confluent-Image is compatile with this Kafka-version.
+
+For more information see: [Supported Versions and Interoperability | Confluent][3]
+
 ### Used Ports
 **Zookeeper**
 * Inside container: listening on port 2181 for the kafka service. 
@@ -58,3 +63,4 @@ Use the following properties:
 
 [1]: https://www.baeldung.com/ops/kafka-docker-setup
 [2]: https://kafkatool.com/download.html
+[3]: https://docs.confluent.io/platform/current/installation/versions-interoperability.html

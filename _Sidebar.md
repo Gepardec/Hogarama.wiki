@@ -6,6 +6,7 @@
   * [Setup Minishift Development Environment](Setup-Minishift-Development-Environment)
   * [Local OpenShift with oc cluster up](Local-OpenShift-with-oc-cluster-up)
   * [Local JBoss Development](Local-JBoss-Development)
+  * [Local Kafka with Docker](Local-Kafka-with-Docker)
   * [CodeReady Workspaces](CodeReady-Workspaces)
     * [Self-signed Certificates](CodeReady-Workspaces-self-signed-certificates)
 * [Using Hogarama](Using-Hogarama)

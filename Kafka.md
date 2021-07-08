@@ -31,12 +31,22 @@ Start local Postgres DB and MongoDB:
 docker run -d  --name my-postgres --rm -p 5432:5432 -e POSTGRES_DB=management -e POSTGRES_USER=hogajama -e POSTGRES_PASSWORD=changepassword postgres
 docker run -d  --name my-mongo -p 27017:27017  -e MONGODB_USERNAME=hogajama -e MONGODB_PASSWORD=changepassword -e MONGODB_DATABASE=hogajamadb bitnami/mongodb:latest
 ```
+
+---
+
 Start Kafka depending on your local setup:
+
+**Installed Kafka**
 ```
 zookeeper-server-start config/zookeeper.properties &
 sleep 10
 kafka-server-start config/server.properties &
 ```
+**Kafka with docker-compose**
+
+see [Local Kafka with Docker](Local-Kafka-with-Docker)
+
+---
 
 Clone JBoss Setup Scripts and setup JBSS environment (adapt):
 ```

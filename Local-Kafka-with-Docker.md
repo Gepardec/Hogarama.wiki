@@ -54,13 +54,17 @@ docker-compose up -d
 ```
 The Kafka server should now be available on Port 29092.
 
-## Connecting to Kafka with Kafka Tool
-To connect to the Kafka running in Docker, there is the possibility to use the [**Offset Explorer**][2], an UI Tool for Kafka.
+## Connecting to Kafka with KafDrop
+To connect to the Kafka running in Docker, there is the possibility to use [**Kafdrop**][2], an UI Tool for Kafka.
 
-Use the following properties:
-* Properties > Zookeeper port: `22181`
-* Advanced > Bootstrap servers: `localhost:29092`
+1. Clone the repo
+2. Build it with `mvn clean package`
+3. Run it with the following command:
+```
+java -jar ./target/kafdrop-2.1.0.jar --zookeeper.connect=localhost:22181 --kafka.brokers=localhost:29092
+```
+Note: Kafdrop will show an error if there are no topics defined on the Kafka. (So maybe push some messages with the Mock-Cli first)
 
 [1]: https://www.baeldung.com/ops/kafka-docker-setup
-[2]: https://kafkatool.com/download.html
+[2]: https://github.com/csalmhof/Kafdrop
 [3]: https://docs.confluent.io/platform/current/installation/versions-interoperability.html

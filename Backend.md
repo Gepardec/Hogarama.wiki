@@ -8,6 +8,3 @@ See [Sensors#adding-new-sensor-types](Sensors#adding-new-sensor-types)
 
 See [Using-Hogarama#configure-the-watering-strategy](Using-Hogarama#configure-the-watering-strategy)
 
-### Scaling the Pods
-
-The Hogajama pods scale up automatically when more users are connected. Not documented yet.

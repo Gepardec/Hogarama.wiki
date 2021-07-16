@@ -3,7 +3,6 @@
   * [Definition of Done](Definition-Of-Done)
   * Definition of Ready
 * [Setup Guide](Setup-Guide)
-  * [Local OpenShift with oc cluster up](Local-OpenShift-with-oc-cluster-up)
   * [Local JBoss Development](Local-JBoss-Development)
   * [CodeReady Workspaces](CodeReady-Workspaces)
     * [Self-signed Certificates](CodeReady-Workspaces-self-signed-certificates)

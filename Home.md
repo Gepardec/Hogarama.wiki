@@ -22,7 +22,7 @@ The project consists of three main parts:
 
 ### Components
 
-As of 30.09.2018 we use the following components plus Keycloak as Single-Sign-On Server:
+As of june 2021 we use the following components plus Keycloak as Single-Sign-On Server:
 
 ![hogaramacomponents](images/hogarama/LF%20Kafka%20Die%20Verwandlung%20-%20Hogarama%20Architektur.jpg)
 

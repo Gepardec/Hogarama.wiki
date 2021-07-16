@@ -13,9 +13,9 @@ Sensor Data is stored in [MongoDB](/Gepardec/Hogarama/wiki/MongoDB).
 The following data can be retrieved over REST services:
 
 ### Sensor names:
-https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/
+https://app-hogarama.apps.p.aws.ocp.gepardec.com/hogajama-rs/rest/sensor/
 ### Sensor data:
-https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/allData
+https://app-hogarama.apps.p.aws.ocp.gepardec.com/hogajama-rs/rest/sensor/allData
 
 Resultset can be limited by 
 * maximum number of data points: add ?maxNumber=yourNumber
@@ -25,5 +25,5 @@ Resultset can be limited by
 * concatenate several constraints with &
 
 For example: 
-* https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/allData?maxNumber=10&sensor=Pflanze
-* https://hogajama-57-hogarama.cloud.itandtel.at/hogajama-rs/rest/sensor/allData?from=05%2F12%2F2017%2008%3A30&to=05%2F12%2F2017%2008%3A40
+* https://app-hogarama.apps.p.aws.ocp.gepardec.com/hogajama-rs/rest/sensor/allData?maxNumber=10&sensor=Pflanze
+* https://app-hogarama.apps.p.aws.ocp.gepardec.com/hogajama-rs/rest/sensor/allData?from=05%2F12%2F2017%2008%3A30&to=05%2F12%2F2017%2008%3A40

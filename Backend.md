@@ -1,4 +1,4 @@
-The Hogajama Backend is responsible for processing the data and prepare the data for the [Frontend](Frontend). It is implemented with JBoss EAP.
+The Hogajama Backend is responsible for processing the data and prepare the data for the Frontend. It is implemented with JBoss EAP.
 
 ### Adding new Sensor Types
 

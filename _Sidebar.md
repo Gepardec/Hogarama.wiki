@@ -10,7 +10,6 @@
   * [Single Sign On](Single-Sign-On)
   * Hogajama
     * [Interfaces](Interfaces)
-    * [Frontend](Frontend)
   * [Kafka](Kafka)
       * [Local Kafka with Docker](Local-Kafka-with-Docker)
 * [Habarama](Habarama)

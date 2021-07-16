@@ -18,8 +18,6 @@ To start on a local machnine execute
 java -jar raspberry-pi-mocks-gui-swarm.jar
 ```
 
-The last version is automatically deployed on OpenShift via S2I after each git commit and currently available under http://mock-gui-57-hogarama.cloud.itandtel.at/
-
 This application requires the environment variable AMQ_HOST. Put the value http://broker-amq-mqtt:1883 in order to send data in AMQ of current project.
 
 Other optional environment variables:

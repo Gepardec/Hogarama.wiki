@@ -1,7 +1,7 @@
 * [Home](./)
-* [Organizational](Organizational)
+* Organizational
   * [Definition of Done](Definition-Of-Done)
-  * [Definition of Ready](Definition-Of-Ready)
+  * Definition of Ready
 * [Setup Guide](Setup-Guide)
   * [Local OpenShift with oc cluster up](Local-OpenShift-with-oc-cluster-up)
   * [Local JBoss Development](Local-JBoss-Development)
@@ -9,11 +9,10 @@
     * [Self-signed Certificates](CodeReady-Workspaces-self-signed-certificates)
 * [Using Hogarama](Using-Hogarama)
 * [Cloud Components](Cloud-Components)
-  * [Fluentd](Fluentd)
-  * [AMQ](AMQ)
+  * AMQ
   * [MongoDB](MongoDB)
   * [Single Sign On](Single-Sign-On)
-  * [Hogajama](Hogajama)
+  * Hogajama
     * [Interfaces](Interfaces)
     * [Frontend](Frontend)
   * [Kafka](Kafka)

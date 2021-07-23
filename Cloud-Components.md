@@ -1,5 +1,5 @@
 The components running in OpenShift are
-  * [Fluentd](/Gepardec/Hogarama/wiki/Fluentd)
+  * ~~[Fluentd](/Gepardec/Hogarama/wiki/Fluentd)~~
   * [AMQ](/Gepardec/Hogarama/wiki/AMQ)
   * [MongoDB](/Gepardec/Hogarama/wiki/MongoDB)
   * [Kafka](/Gepardec/Hogarama/wiki/Kafka)

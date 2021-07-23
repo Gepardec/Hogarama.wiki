@@ -3,7 +3,7 @@ OUTDATED - Only parts of this are up-to-date
 If you want to develop Hogajama locally, you can start a local WildFly/JBoss and connect to PostgreDB, MongoDB and AMQ that is running local on Openshift in Docker. For this the PostgreDB, MongoDB and AMQ port on OpenShift will be forwarded to localhost. In the following we describe this in detail.
 
 ## Prerequisites
-* JBoss (tested with Wildfly 11, EAP 7.0.0)
+* JBoss (tested with Wildfly 23.0.1.Final)
 * Docker (tested with Version 2.1.0.5)
 * oc commandline-tool (connect to your project on openshift)
 * helm (package-manager for kubernetes)

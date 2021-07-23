@@ -23,7 +23,7 @@ Deployments
   **Attention: Before you run the .sh/.cmd File, please reade the next Section "Setup JBossEAP Server Prerequisites"**
 
 ## Setup JBossEAP Server Prerequisites
-* place the needed/preferred eap server as a .zip File in your Downloads Folder from your User (standard: "jboss-eap-7.0.0.zip")
+* place the needed/preferred eap server as a .zip File in your Downloads Folder from your User (z.B.: standard: "jboss-eap-7.0.0.zip")
   * (when you want another JBoss version, then you have to edit the .sh/.cmd file)
 * add insecure-registries to Docker
   * Linux:

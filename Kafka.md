@@ -69,3 +69,10 @@ You may stop the unused MDB to prevent warnings in jboss-cli: `/deployment=hogaj
 ```
 Hogarama/Hogajama/raspberry-pi-mocks/raspberry-pi-mocks-cli/mock-cli-kafka.sh
 ```
+
+## Turn off security
+If you have no Keycloak available or you don't want to use security in a development environment you can turn off security in `hogarama_local.env` with the feature `NOSECURITY`:
+
+```
+FEATURES="DEPLOY NOSECURITY"
+``` 

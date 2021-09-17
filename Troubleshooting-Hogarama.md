@@ -4,7 +4,8 @@ This page gives some hints how you can troubleshoot various problems with Hogara
 
 The error says that JBoss didn't find any data in the Mongodb. There can be several reasons for this.
 * The Client didn't send data
-* Fluentd didn't forward the data
+* The Kafka-Conncetor didn't forward the data from ActiveMQ to Kafka
+* Hogajama can't read the data from Kafka
 * The connection from Hogajama (JBoss) to MongoDB is lost
 * MongoDB is down
 
@@ -15,15 +16,26 @@ The easiest way to check whether the server part is functional is to use the [Ra
 Send a GET Request to ```<Actor RS URL>?location=...&actorName=...&duration=...```
 
 ### Check Logs
-First thing is to check the Logs of the pods from the Fluentd, Hogajama and Mongodb. In Fluentd you should see something like this:
+First thing is to check the Logs of the pods from the Fluentd, Hogajama and Mongodb. In Hogajama you should see something like this:
 ```
-2018-09-30 21:38:32.334158357 +0200 habarama: {"sensorName":"GruenerGepard","type":"sparkfun","value":73,"location":"Wien","version":1,"time":"2018-09-30T21:38:32+02:00"}
-2018-09-30 21:38:49.339616481 +0200 habarama: {"sensorName":"GruenerGepard","type":"sparkfun","value":75,"location":"Wien","version":1,"time":"2018-09-30T21:38:49+02:00"}
-2018-09-30 21:39:06.346601746 +0200 habarama: {"sensorName":"GruenerGepard","type":"sparkfun","value":72,"location":"Wien","version":1,"time":"2018-09-30T21:39:06+02:00"}
-2018-09-30 21:39:23.357627899 +0200 habarama: {"sensorName":"GruenerGepard","type":"sparkfun","value":73,"location":"Wien","version":1,"time":"2018-09-30T21:39:23+02:00"}
-2018-09-30 21:39:40.369556706 +0200 habarama: {"sensorName":"GruenerGepard","type":"sparkfun","value":72,"location":"Wien","version":1,"time":"2018-09-30T21:39:40+02:00"}
+12:17:58,600 INFO  [com.gepardec.hogarama.service.WateringKafkaEndpoint] (vert.x-eventloop-thread-0) Receive message from habarama-in: {"sensorName": "DIYGepard1", "type": "sparkfun", "value": 525, "location": "Wien", "version": 1 }
 ```
 If something is wrong, you most likely see some Error messages in the logs
+
+### Do we get data in Kafka?
+
+See [[Kafka]] and use the following:
+```
+kafka-console-consumer --bootstrap-server https://gepardec-kafka-cluster-kafka-bootstrap-hogarama-kafka.apps.play.gepaplexx.com:443 --topic habarama --consumer-property security.protocol=SSL --consumer-property ssl.truststore.password=password --consumer-property ssl.truststore.location=Hogajama/configuration/local_configuration/kafka-truststore.jks 
+```
+You should see something like:
+```
+{"sensorName": "verspielterGepard", "type": "sparkfun", "value": 631, "location": "Wien", "version": 1 }
+{"sensorName": "DIYGepard1", "type": "sparkfun", "value": 523, "location": "Wien", "version": 1 }
+{"sensorName": "verspielterGepard", "type": "sparkfun", "value": 630, "location": "Wien", "version": 1 }
+{"sensorName": "DIYGepard1", "type": "sparkfun", "value": 524, "location": "Wien", "version": 1 }
+```
+
 
 ### Check for data in MongoDB
 

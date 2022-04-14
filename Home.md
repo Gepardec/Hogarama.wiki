@@ -2,7 +2,7 @@ Welcome to the Hogarama wiki!
 
 Hogarama is an internal project from [Gepardec](http://www.gepardec.com) to experiment with some technologies and showcase [OpenShift](https://www.openshift.com).
 
-One part runs in the [Cloud](/Gepardec/Hogarama/wiki/Cloud), the other is installed on [Raspberry Pi](/Gepardec/Hogarama/wiki/Habarama).
+One part runs in the [Cloud](https://github.com/Gepardec/Hogarama/wiki/Cloud-Components), the other is installed on [Raspberry Pi](/Gepardec/Hogarama/wiki/Habarama).
 
 ## News
  * 2021-04-02: In a new Learnig Friday Project we integrate [Kafka](Kafka) into Hogarama.

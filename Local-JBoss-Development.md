@@ -26,6 +26,10 @@ Deployments
 * place the needed/preferred eap server as a .zip File in your Downloads Folder from your User (z.B.: standard: "jboss-eap-7.0.0.zip")
   * (when you want another JBoss version, then you have to edit the .sh/.cmd file)
 * add insecure-registries to Docker
+  * MacOS:
+    * Navigate in the Docker Desktop Application to Preferences/Docker Engine
+    * add `"insecure-registries":["172.30.0.0/16"]` to the daemon settings
+    * Apply changes & restart
   * Linux:
     * create daemon.json File in _etc/docker_
     * add {"insecure-registries":["172.30.0.0/16"]}

@@ -48,6 +48,8 @@ Deployments
   * make sure none of them is in use
 * No local Database (mongo, postgre) should be running
 * helm (if not already installed)
+  * MacOS:
+    * `brew install helm`
   * Linux:
     * `sudo snap install helm --classic`
   * Windows: 

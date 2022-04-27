@@ -19,7 +19,7 @@ Following deployments are on the JBoss:
 
 ## Setup JBoss Server Prerequisites
 
-* following ports are used during the installation: 5432, 27017, 61616
+* following ports are used during the installation: 5432
   * make sure none of them is in use
 * helm
   * MacOS: `brew install helm`

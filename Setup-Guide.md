@@ -6,7 +6,8 @@ There is more than one way to setup a local (development-)environment for Hogara
 We might or might not be working on consolidating these different documentations ;-)
 
 ## CodeReady Workspaces
-First you need access to our [Openshift4 Cluster](https://console-openshift-console.apps.p.aws.ocp.gepardec.com/).  
+
+First you need access to our [Openshift4 Cluster](https://play.gepaplexx.com/).  
 All you need for this setup is a browser to develop Hogarama.  
 Follow the instructions in [CodeReady Workspaces](CodeReady-Workspaces).
 

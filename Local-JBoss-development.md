@@ -32,9 +32,13 @@ Following deployments are on the JBoss:
 
 ## Start all required services for the local development
 
-* Postgres
-  * [Postgres on OpenShift via HelmChart](../blob/master/OpenShift3/Templates/postgres/README.md)
-    * Portforward: `oc port-forward service/postgresql 5432:5432`
+### Postgres
+
+In our case postgres is running in OpenShift and we use port-forwarding to create a connection to it.
+Feel free to use other setups of postgres using e.g. Docker!
+
+1. [Postgres on OpenShift via HelmChart](../blob/master/OpenShift3/Templates/postgres/README.md)
+2. Portforward: `oc port-forward service/postgresql 5432:5432`
 
 ## Create JBoss Server
 

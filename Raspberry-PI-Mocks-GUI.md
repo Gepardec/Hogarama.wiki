@@ -15,12 +15,15 @@ This will create an Wilfdly Swarm executable jar under Habarama/raspberry-pi-moc
 ## Run
 To start on a local machnine execute
 ```
-java -jar raspberry-pi-mocks-gui-swarm.jar
+java -jar raspberry-pi-mocks-gui-thorntail.jar
 ```
 
-This application requires the environment variable AMQ_HOST. Put the value http://broker-amq-mqtt:1883 in order to send data in AMQ of current project.
+This application requires following environment variables:
+* AMQ_HOST (e.g. http://broker-amq-mqtt:1883, https://localhost:8883 or another AMQ host url)
+* KEYCLOAK_AUTH_SERVER_URL
 
 Other optional environment variables:
+* SWARM_PORT_OFFSET (Use this port offset if another server is already running on port 8080)
 * AMQ_USER
 * AMQ_PASSWDORD
 * AMQ_TOPICS

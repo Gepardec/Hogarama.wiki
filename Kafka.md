@@ -46,7 +46,7 @@ kafka-server-start config/server.properties &
 
 see [Local Kafka with Docker](Local-Kafka-with-Docker)
 
----
+**Setup local Wildfly**
 
 Clone JBoss Setup Scripts and setup JBSS environment (adapt):
 ```

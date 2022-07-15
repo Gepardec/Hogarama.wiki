@@ -29,7 +29,7 @@ kafka-topics --bootstrap-server https://gepardec-kafka-cluster-kafka-bootstrap-k
 Start local Postgres DB and MongoDB:
 ```
 docker run -d  --name my-postgres --rm -p 5432:5432 -e POSTGRES_DB=management -e POSTGRES_USER=hogajama -e POSTGRES_PASSWORD=changepassword postgres
-docker run -d  --name my-mongo -p 27017:27017  -e MONGODB_USERNAME=hogajama -e MONGODB_PASSWORD=changepassword -e MONGODB_DATABASE=hogajamadb bitnami/mongodb:latest
+docker run -d  --name my-mongo -p 27017:27017  -e MONGODB_USERNAME=hogajama -e MONGODB_PASSWORD=changepassword -e MONGODB_DATABASE=hogajamadb -e ALLOW_EMPTY_PASSWORD=YES bitnami/mongodb:latest
 ```
 
 ---

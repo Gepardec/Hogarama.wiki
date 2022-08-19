@@ -1,58 +1,34 @@
-**NEED TO BE TESTED ON WINDOWS WITH ADAPTION OF THIS PAGE (IF NEEDED)! **
+**TBD:** Need to be tested or extended for Windows with Adaption of this page
 
-If you want to develop Hogajama locally, you can start a local JBoss and connect to PostgreSQL, that is running in OpenShift 4.
+If you want to develop Hogajama locally, you can start a local Wildfly and connect to a PostgreSQL and MongoDB running in Docker Containers.
 
-In the following we describe this in detail.
+## Setup Guide
 
-Following deployments are on the JBoss:
-* hogajama-rs
-* hogajama-frontend
-* hogajama-angular-frontend
+### Setup PostgreSQL in Docker
 
-## Prerequisites
+```
+docker run -d  --name hogarama-postgres -p 5432:5432 -e POSTGRES_DB=management -e POSTGRES_USER=hogajama -e POSTGRES_PASSWORD=changepassword postgres
+```
 
-* JBoss (tested with Wildfly 23.0.1.Final)
-* oc commandline-tool (v4.2.0)
-* helm (package-manager for kubernetes)
-* chocolatey (windows only)
-* git-bash (windows only)
+### Setup MongoDB in Docker
+```
+docker run -d  --name hogarama-mongo -p 27017:27017  -e MONGODB_USERNAME=hogajama -e MONGODB_PASSWORD=changepassword -e MONGODB_DATABASE=hogajamadb -e ALLOW_EMPTY_PASSWORD=yes bitnami/mongodb:latest
+```
 
-## Setup JBoss Server Prerequisites
+### Setup Wildfly
 
-* following ports are used during the installation: 5432
-  * make sure none of them is in use
-* helm
-  * MacOS: `brew install helm`
-  * Linux: `sudo snap install helm --classic`
-  * Windows:
-    * helm can be installed through chocolatey: https://chocolatey.org/install
-    * after the installation of chocolatey, run following command in the console: `choco install kubernetes-helm`
-* Make sure the current OpenShift project is your own by running `oc project`
-  * You can switch to your project with `oc project my-hogarama-playground`
-
-## Start all required services for the local development
-
-### Postgres
-
-In our case postgres is running in OpenShift and we use port-forwarding to create a connection to it.
-Feel free to use other setups of postgres using e.g. Docker!
-
-1. [Postgres on OpenShift via HelmChart](../blob/master/OpenShift3/Templates/postgres/README.md)
-2. Portforward: `oc port-forward service/postgresql 5432:5432`
-
-## Create JBoss Server
-
-Place the server source folder as a .zip file in your `Downloads` folder from your user. In this case there is a `wildfly-23.0.1.Final.zip` in the Downloads folder.
+Download the [Wildfly Server (26.1.1.Final)](https://github.com/wildfly/wildfly/releases/download/26.1.1.Final/wildfly-26.1.1.Final.zip) and place the server source folder as a .zip file in the `Downloads` folder of your user. In this case there is a `wildfly-26.1.1.Final.zip` in the Downloads folder.
 
 Clone JBoss Setup Scripts and setup JBSS environment:
+(in this example the `JBSS` Folder is placed next to the `Hogarama` Folder)
 
 ```
 git clone git@github.com:Gepardec/JBSS.git
-./JBSS/bin/setup.sh -i hogajama -r wildfly-23.0.1.Final
+./JBSS/bin/setup.sh -i hogajama -r wildfly-26.1.1.Final
 echo export ENV_FILE=`pwd`/Hogarama/codereadyworkspace/hogarama_local.env >> ~/.hogajamarc
 ```
 
-Have a look to the `hogarama_local.env` file, this is the configuration of your local hogajama
+Have a look to the `hogarama_local.env` file, this is the configuration of your local hogajama.
 
 Configure your local JBoss:
 
@@ -65,13 +41,31 @@ Use `hogajama help` to find out more.
 
 You may stop the unused MDB to prevent warnings in jboss-cli: `/deployment=hogajama-rs-0.0.1-SNAPSHOT.war/subsystem=ejb3/message-driven-bean=WateringMDB:stop-delivery`
 
-## Deployment
+### Deployments
 
-* After you started all necessary Services and all portforwards were successful, you can now deploy the Projects to your generated JBossEAP Server.
+Following deployments are on the JBoss:
+* hogajama-rs
+* hogajama-frontend
+* hogajama-angular-frontend
 
-## Troubleshooting
+### Troubleshooting
 
+#### Running Wildfly from IntelliJ in Debug Mode
+
+**Problem:** 
+`ERROR: Cannot load this JVM TI agent twice, check your java command line for duplicate jdwp options.`
+
+This is happening, because IntelliJ is passing JAVA_OPTS parameters already defined in the `standalone.conf`
+
+**Solution:**
+Edit the `standalone.conf` in your `jboss-hogajama/bin` Folder:
+* Comment out this line: `JAVA_OPTS="$JAVA_OPTS -agentlib:jdwp=transport=dt_socket,address=8787,server=y,suspend=n"`
+
+***
+
+**Problem:** 
 Website shows "Could not load data. Please try again later."
+
+**Solution:**
 * You didn't send data. You can send data with [Raspberry-PI-Mocks-GUI](Raspberry-PI-Mocks-GUI)
-* Check if you are still connected to MongoDB. Sometimes connection is lost.
 * If you just added the environment variables, restart your JBoss, IDE

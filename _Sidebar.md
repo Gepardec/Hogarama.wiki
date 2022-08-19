@@ -1,7 +1,6 @@
 * [Home](./)
 * [Setup Guide](Setup-Guide)
   * [Local JBoss Development](Local-JBoss-Development)
-  * [Local JBoss Development (outdated)](Local-JBoss-Development-(OUTDATED))
   * [CodeReady Workspaces](CodeReady-Workspaces)
     * [Self-signed Certificates](CodeReady-Workspaces-self-signed-certificates)
 * [Using Hogarama](Using-Hogarama)

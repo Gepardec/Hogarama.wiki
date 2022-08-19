@@ -9,7 +9,7 @@ One part runs in the [Cloud](https://github.com/Gepardec/Hogarama/wiki/Cloud-Com
 
 ## Demo
 
-DEMO URL: https://tinyurl.com/hogarama-dev2
+DEMO URL: https://app-hogarama.apps.steppe.gepaplexx.com/
 
 ## Architecture
 

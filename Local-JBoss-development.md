@@ -127,7 +127,7 @@ cd /tmp/setup/config-mandatory
 hogajama configure .
 ```
 
-##### Kafka config
+##### Kafka config (optional)
 Enable Kafka in your local JBoss:
 ```
 docker exec -it hogajama bash
@@ -138,23 +138,6 @@ Disable Kafka in your local JBoss :
 ```
 docker exec -it hogajama bash
 cd /tmp/setup/config-disable-kafka
-hogajama configure .
-```
-
-##### Security config
-Turning on security means that a bearer token is required for the hogarama REST endpoits.
-
-Turning on security in your local JBoss:
-```
-docker exec -it hogajama bash
-cd /tmp/setup/config-security-on
-hogajama configure .
-```
-
-Turning off security in your local JBoss :
-```
-docker exec -it hogajama bash
-cd /tmp/setup/config-security-off
 hogajama configure .
 ```
 

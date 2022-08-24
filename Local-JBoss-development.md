@@ -50,7 +50,7 @@ Following deployments are on the JBoss:
 
 ### Optional modules
 
-For each complex component (e.g. JWT with Keycloak) there should be a dummy component (optional module) that uses only basic Java (JEE) methods. For example we link at compile time the dummy security or the JWT security component to the WAR application. [See Modularisation Architecture](../Modularisation-Architecture)
+For each complex component (e.g. JWT with Keycloak) there should be a dummy component (optional module) that uses only basic Java (JEE) methods. For example we link at compile time the dummy security or the JWT security component to the WAR application. [See Modularisation Architecture](Modularisation-Architecture)
 
 #### Security module
 

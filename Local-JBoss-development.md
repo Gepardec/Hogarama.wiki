@@ -58,8 +58,12 @@ Following deployments are on the JBoss:
 This is happening, because IntelliJ is passing JAVA_OPTS parameters already defined in the `standalone.conf`
 
 **Solution:**
+1. 
 Edit the `standalone.conf` in your `jboss-hogajama/bin` Folder:
 * Comment out this line: `JAVA_OPTS="$JAVA_OPTS -agentlib:jdwp=transport=dt_socket,address=8787,server=y,suspend=n"`
+
+2.
+IntelliJ: Disable the `Pass environment variables` within the Run/Debug Configuration->Startup/Connection for your Wildfly Server
 
 ***
 

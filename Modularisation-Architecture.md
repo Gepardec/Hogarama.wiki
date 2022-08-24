@@ -1,0 +1,5 @@
+Hogarama is not a big application. Still it is rather complex (by design) and a full Hogarama installation uses many components from JBoss and Keycloak to Kafka and Postgres. It is rather painful to setup all these components in a development environment. Therefore we designed a modular system that enables us to use only a minimal set of components in a development environment, depending on which part of the application you are working on.
+
+The following diagram shows the concept with a security component
+![image](https://user-images.githubusercontent.com/1012746/185590319-a04aed30-0ff9-425a-8ddf-da7b634dd8a2.png)
+For each complex componente (e.g. JWT with Keycloak) there should be a dummy component that uses only basic Java (JEE) methods. At compile time we link either the dummy or the JWT component to the WAR application.

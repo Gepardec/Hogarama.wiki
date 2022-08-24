@@ -28,7 +28,7 @@ git clone git@github.com:Gepardec/JBSS.git
 echo export ENV_FILE=`pwd`/Hogarama/codereadyworkspace/hogarama_local.env >> ~/.hogajamarc
 ```
 
-Have a look to the `hogarama_local.env` file, this is the configuration of your local hogajama.
+Have a look to the [hogarama_local.env](https://github.com/Gepardec/Hogarama/blob/master/codereadyworkspace/hogarama_local.env) file, this is the configuration of your local hogajama.
 
 Configure your local JBoss:
 

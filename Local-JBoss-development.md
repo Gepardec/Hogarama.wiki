@@ -48,6 +48,33 @@ Following deployments are on the JBoss:
 * hogajama-frontend
 * hogajama-angular-frontend
 
+### Optional modules
+
+For each complex component (e.g. JWT with Keycloak) there should be a dummy component (optional module) that uses only basic Java (JEE) methods. For example we link at compile time the dummy security or the JWT security component to the WAR application. [See Modularisation Architecture](../Modularisation-Architecture)
+
+#### Security module
+
+The microprofile JWT security is activated by default. It allows us to use the Keycloak or other identity providers for authentication or authorization. In this case, we acquire all necessary data from bearer tokens sent in the authorization header.
+
+However, the configuration of an identity provider for the local environment could be an overhead, if a developer works on some feature, that does not involve the security directly. For such scenarios, the hogarama can be built and started with the dummy security module.
+
+To do so, just build the modules `hogajama-rs` and `hogajama-angular-frontend` with the maven profile **security-dummy**, e.g.: `mvn clean package -Psecurity-dummy`.
+
+After deployment, all REST-Services accept the dummy security header in the form `"Authorization: Dummy <BASE64 encoded dummy user json object>"`. The user object has the following format:
+```
+{
+  "name": "...",
+  "email": "...",
+  "givenName": "...",
+  "familyName": "..."
+}
+```
+This dummy security header allows also simulate different users, because the backend uses email as a unique user identifier.
+
+In order to perform quick test, whether the dummy security is configured correctly, you can run the script `/hogajama-rs/src/test/resources/testRest.sh`. The script makes several calls with a dummy security header. If you do not see any `401` or `403` response codes in the script outputs (expected are `200` or `500` with exception message), then everything is configured correctly.
+
+You can also configure a dummy security user in the angular frontend ([http://localhost:8080/unitmanagement](http://localhost:8080/unitmanagement)) under the "Login" section.
+
 ### Troubleshooting
 
 #### Running Wildfly from IntelliJ in Debug Mode

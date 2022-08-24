@@ -28,3 +28,4 @@
 * Developer Guideline
   * [Contributing](Contributing)
   * [Git Commit Message Guideline](Git-Commit-Message-Guideline)
+  * [Modularisation Architecture](Modularisation-Architecture)

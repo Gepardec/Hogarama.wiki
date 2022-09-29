@@ -1,4 +1,4 @@
-Hogarama needs the following 4 informations from keycloak for identifying and further processing.
+Hogarama needs the following 4 informations from keycloak for identifying the user and further processing.
 
 * name
 * email

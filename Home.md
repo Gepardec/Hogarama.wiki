@@ -22,9 +22,9 @@ The project consists of three main parts:
 
 ### Components
 
-As of june 2021 we use the following components plus Keycloak as Single-Sign-On Server:
+As of June 2021 we use the following components plus Keycloak as Single-Sign-On Server:
 
-![hogaramacomponents](images/hogarama/LF%20Kafka%20Die%20Verwandlung%20-%20Hogarama%20Architektur.jpg)
+![hogaramacomponents](images/hogarama/Hogarama_Architektur.jpg)
 
 ### Requirements
 Hogarama should fulfill the following requirements:

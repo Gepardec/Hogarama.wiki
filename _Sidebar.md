@@ -28,6 +28,7 @@
 * [Troubleshooting Hogarama](Troubleshooting-Hogarama)
 * [Optional Modules](Optional-Modules)
   * [Modularisation Architecture](Modularisation-Architecture)
+  * [Messaging Modules](Messaging-Modules)
 * Developer Guideline
   * [Contributing](Contributing)
   * [Git Commit Message Guideline](Git-Commit-Message-Guideline)

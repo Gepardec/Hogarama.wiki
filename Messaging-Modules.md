@@ -1,14 +1,13 @@
-# Messaging-Modules
 Hogajama uses messaging to recieve sensor data from (Habarama-) clients. This page has developer focus, like configuration and testing in a local environment.
 
-## messaging-mdb
+# messaging-mdb
 
 This modules uses an MDB to read sensor data from an ActiveMQ queue.
 
-### Compile
+## Compile
 `(cd Hogajama && mvn clean install -P security-dummy,messaging-mdb)`
 
-### Local Testing
+## Local Testing
 If you have access to a Kubernetes/OpenShift cluster, the easiest way to obtain an ActiveMQ installation is to install the resources from the helm chart and forward the port to the local environemnt:
 ```
 oc new-project hogarama-pg
@@ -30,14 +29,14 @@ Observe in the Wildfly logfile that sensor-data is recieved:
 Receive sensorData: SensorData [id=null, time=null, sensorName=Pflanze, type=wasser, value=5.0, location=Wien, version=0]
 ```
 
-## messaging-kafka
+# messaging-kafka
 
 This module uses Kafka to read sensor data.
 
-### Compile
+## Compile
 `(cd Hogajama && mvn clean install -P security-dummy,messaging-kafka)`
 
-### Local Testing
+## Local Testing
 If you have access to a Kafka installation, you can share it with different Hogajama instances by using a prefix for the topics.
 Set 
 ```
@@ -61,14 +60,14 @@ Observe in the Wildfly logfile that sensor-data is recieved:
 Receive sensorData: SensorData [id=null, time=null, sensorName=Pflanze, type=wasser, value=5.0, location=Wien, version=0]
 ```
 
-## messaging-rest
+# messaging-rest
 
 This module uses a REST service to read sensor data. It is meant for testing only.
 
-### Compile
+## Compile
 `(cd Hogajama && mvn clean install -P security-dummy,messaging-rest)`
 
-### Local Testing
+## Local Testing
 
 Install Wildfly and deploy Hogajama as described in [Local-JBoss-Development#setup-guide](Local JBoss Development->Setup Guide).
 

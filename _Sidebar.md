@@ -26,7 +26,8 @@
     * [GPIO Actor](GPIO-Actor)
     * [Console Actor](Console-Actor)
 * [Troubleshooting Hogarama](Troubleshooting-Hogarama)
+* [Optional Modules](Optional-Modules)
+  * [Modularisation Architecture](Modularisation-Architecture)
 * Developer Guideline
   * [Contributing](Contributing)
   * [Git Commit Message Guideline](Git-Commit-Message-Guideline)
-  * [Modularisation Architecture](Modularisation-Architecture)

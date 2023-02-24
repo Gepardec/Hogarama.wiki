@@ -5,6 +5,7 @@ Hogarama is an internal project from [Gepardec](http://www.gepardec.com) to expe
 One part runs in the [Cloud](https://github.com/Gepardec/Hogarama/wiki/Cloud-Components), the other is installed on [Raspberry Pi](/Gepardec/Hogarama/wiki/Habarama).
 
 ## News
+ * 2023-02-24: In a series of Learning Friday Projects we work on simplifying local development with Hogarama.
  * 2021-04-02: In a new Learnig Friday Project we integrate [Kafka](Kafka) into Hogarama.
 
 ## Demo

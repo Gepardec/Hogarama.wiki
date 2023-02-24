@@ -28,6 +28,7 @@
 * [Troubleshooting Hogarama](Troubleshooting-Hogarama)
 * [Optional Modules](Optional-Modules)
   * [Modularisation Architecture](Modularisation-Architecture)
+  * [Security Modules](Security-Modules)
   * [Messaging Modules](Messaging-Modules)
 * Developer Guideline
   * [Contributing](Contributing)

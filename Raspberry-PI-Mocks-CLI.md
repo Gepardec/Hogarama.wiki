@@ -1,4 +1,4 @@
-Raspberry PI Mocks CLI imitates messages, that Raspberries send to ActiveMQ using MQTT or directly to the Kafka Cluster and allows testing without connecting sensors and real Raspberries.
+Raspberry PI Mocks CLI imitates messages, that Raspberries send to ActiveMQ using MQTT, directly to the Kafka Cluster or via HTTP to a REST-Endpoint (bypassing amq and kafka) and allows testing without connecting sensors and real Raspberries.
 
 ## Prerequisites
 * JDK 8
@@ -31,10 +31,15 @@ java -jar hogarama-mock-cli.jar -t /tmp/testData.json -c /tmp/testConfig.prop --
 ```
 Example call for Kafka:
 ```
-java java -jar hogarama-mock-cli.jar -b kafka -t /tmp/testData.json -c /tmp/kafkaTestConfig.prop --delayMs 5000
+java -jar hogarama-mock-cli.jar -b kafka -t /tmp/testData.json -c /tmp/kafkaTestConfig.prop --delayMs 5000
+```
+Example call for REST:
+```
+java -jar hogarama-mock-cli.jar -b rest -t /tmp/testData_small.json -c /tmp/restTestConfig.prop --delayMs 5000
 ```
 Example content of data file:
 ```
+
 [{
     "sensorName" : "Pflanze",
     "type" : "wasser",
@@ -72,4 +77,9 @@ brokerHost=https://localhost:9092
 brokerUser=mq_habarama
 brokerPassword=mq_habarama_pass
 brokerTopic=habarama
+```
+
+Example content of configuration file for REST:
+```
+dummyMessagingRestEndpointUrl=http://localhost:8080/hogajama-rs/rest/messaging/sensorData
 ```

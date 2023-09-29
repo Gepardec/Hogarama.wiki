@@ -2,6 +2,15 @@
 
 If you want to develop Hogajama locally, you can start a local Wildfly and connect to a PostgreSQL and MongoDB running in Docker Containers.
 
+## Compile
+
+To get started locally, it is best to use only simple components for the runtime. For example, don't use Keycloak or Kafka. [See Modularisation Architecture](Modularisation-Architecture) and [Optional Modules](Optional-Modules). Compile e.g. with:
+```
+(cd Hogajama && mvn clean install -P security-dummy,messaging-rest)
+```
+
+See [Messaging-Modules](Messaging-Modules) for starting Tests in this setup.
+
 ## Setup Guide
 
 ### Setup PostgreSQL in Docker
@@ -140,10 +149,6 @@ docker exec -it hogajama bash
 cd /tmp/setup/config-disable-kafka
 hogajama configure .
 ```
-
-### Optional modules
-
-For each complex component (e.g. JWT with Keycloak) there should be a dummy component (optional module) that uses only basic Java (JEE) methods. For example we link at compile time the dummy security or the JWT security component to the WAR application. [See Modularisation Architecture](Modularisation-Architecture) and [Optional Modules](Optional-Modules).
 
 
 ### Troubleshooting

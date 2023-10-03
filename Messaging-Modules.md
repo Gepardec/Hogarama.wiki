@@ -19,7 +19,7 @@ oc port-forward $POD 61616 &
 oc port-forward $POD 8883 &
 cd ../../..
 ```
-Install Wildfly and deploy Hogajama as described in [Local-JBoss-Development#setup-guide](Local JBoss Development->Setup Guide).
+Install Wildfly and deploy Hogajama as described in [Local JBoss Development -> Setup Guide](Local-JBoss-Development#setup-guide).
 Then you can start the test-script that sends data to ActiveMQ:
 ```
 ./Hogajama/raspberry-pi-mocks/raspberry-pi-mocks-cli/mock-cli-amq.sh 
@@ -44,7 +44,7 @@ export KAFKA_TOPIC_PREFIX="mytest"
 ```
 in your environment file (e.g. `hogajama.env`).
 
-Install Wildfly and deploy Hogajama as described in [Local-JBoss-Development#setup-guide](Local JBoss Development->Setup Guide).
+Install Wildfly and deploy Hogajama as described in [Local JBoss Development -> Setup Guide](Local-JBoss-Development#setup-guide).
 
 Look at `./Hogajama/raspberry-pi-mocks/raspberry-pi-mocks-cli/examples/kafkaTestConfigWithCluster.prop` and set 
 `brokerTopic=mytesthabarama`
@@ -69,7 +69,7 @@ This module uses a REST service to read sensor data. It is meant for testing onl
 
 ## Local Testing
 
-Install Wildfly and deploy Hogajama as described in [Local-JBoss-Development#setup-guide](Local JBoss Development->Setup Guide).
+Install Wildfly and deploy Hogajama as described in [Local JBoss Development -> Setup Guide](Local-JBoss-Development#setup-guide).
 
 ```
 ./Hogajama/raspberry-pi-mocks/raspberry-pi-mocks-cli/mock-cli-rest.sh

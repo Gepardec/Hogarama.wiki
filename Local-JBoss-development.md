@@ -18,7 +18,11 @@ See [Messaging-Modules](Messaging-Modules) for starting Tests in this setup.
 ```
 docker run -d  --name hogarama-postgres -p 5432:5432 -e POSTGRES_DB=management -e POSTGRES_USER=hogajama -e POSTGRES_PASSWORD=changepassword postgres
 ```
-
+You don't have to, but you may insert some configuration data into the management database:
+```
+echo 'drop schema hogajama cascade;' | docker run -i --rm  --network host -e PGPASSWORD=changepassword postgres psql -h localhost  -p 5432 -d management -U hogajama
+cat Hogajama/configuration/postgres_backup_2023_07_10.txt | docker run -i --rm --network host -e PGPASSWORD=changepassword postgres psql -h localhost  -p 5432 -d management -U hogajama
+```
 ### Setup MongoDB in Docker
 ```
 docker run -d  --name hogarama-mongo -p 27017:27017  -e MONGODB_USERNAME=hogajama -e MONGODB_PASSWORD=changepassword -e MONGODB_DATABASE=hogajamadb -e ALLOW_EMPTY_PASSWORD=yes bitnami/mongodb:latest

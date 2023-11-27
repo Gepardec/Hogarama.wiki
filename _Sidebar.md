@@ -4,6 +4,7 @@
   * [Create Keycloak Mappers for Hogarama](Create-Keycloak-Mappers-for-Hogarama)
   * [CodeReady Workspaces](CodeReady-Workspaces)
     * [Self-signed Certificates](CodeReady-Workspaces-self-signed-certificates)
+  * [OpenAPI/Swagger](OpenAPI-Swagger)
 * [Using Hogarama](Using-Hogarama)
 * [Cloud Components](Cloud-Components)
   * AMQ

@@ -8,7 +8,7 @@ This modules uses an MDB to read sensor data from an ActiveMQ queue.
 `(cd Hogajama && mvn clean install -P security-dummy,messaging-mdb)`
 
 ## Local Testing
-If you have access to a Kubernetes/OpenShift cluster, the easiest way to obtain an ActiveMQ installation is to install the resources from the helm chart and forward the port to the local environemnt:
+If you have access to a Kubernetes/OpenShift cluster, the easiest way to obtain an ActiveMQ installation is to install the resources from the helm chart and forward the port to the local environment:
 ```
 oc new-project hogarama-pg
 cd OCP-Infrastructure/helm/amq

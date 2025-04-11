@@ -30,14 +30,14 @@ docker run -d  --name hogarama-mongo -p 27017:27017  -e MONGODB_USERNAME=hogajam
 
 ### Setup Wildfly
 
-Download the [Wildfly Server (26.1.1.Final)](https://github.com/wildfly/wildfly/releases/download/26.1.1.Final/wildfly-26.1.1.Final.zip) and place the server source folder as a .zip file in the `Downloads` folder of your user. In this case there is a `wildfly-26.1.1.Final.zip` in the Downloads folder.
+Download the [Wildfly Server](https://github.com/wildfly/wildfly/releases) (29.0.1.Final) and place the server source folder as a .zip file in the `Downloads` folder of your user. In this case there is a `wildfly-29.0.1.Final.zip` in the Downloads folder.
 
 Clone JBoss Setup Scripts and setup JBSS environment:
 (in this example the `JBSS` Folder is placed next to the `Hogarama` Folder)
 
 ```
 git clone git@github.com:Gepardec/JBSS.git
-./JBSS/bin/setup.sh -i hogajama -r wildfly-26.1.1.Final
+./JBSS/bin/setup.sh -i hogajama -r 29.0.1.Final
 echo export ENV_FILE=`pwd`/Hogarama/codereadyworkspace/hogarama_local.env >> ~/.hogajamarc
 ```
 

@@ -37,7 +37,7 @@ Clone JBoss Setup Scripts and setup JBSS environment:
 
 ```
 git clone git@github.com:Gepardec/JBSS.git
-./JBSS/bin/setup.sh -i hogajama -r 29.0.1.Final
+./JBSS/bin/setup.sh -i hogajama -r wildfly-29.0.1.Final
 echo export ENV_FILE=`pwd`/Hogarama/codereadyworkspace/hogarama_local.env >> ~/.hogajamarc
 ```
 

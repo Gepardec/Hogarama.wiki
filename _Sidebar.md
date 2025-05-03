@@ -13,7 +13,8 @@
   * Hogajama
     * [Interfaces](Interfaces)
   * [Kafka](Kafka)
-      * [Local Kafka with Docker](Local-Kafka-with-Docker)
+    * [Local Kafka with Docker](Local-Kafka-with-Docker)
+  * [PostgreSQL](/Gepardec/Hogarama/wiki/PostgreSQL)
 * [Habarama](Habarama)
   * [Raspberry Pi](Raspberry)
       * [Setup](Habarama-Setup-Guide)
